@@ -1,9 +1,9 @@
 {
- "updated": "2026-11-28T13:29:59Z",
+ "updated": "2026-11-29T13:42:45Z",
  "fetched_ok": 29,
  "totals": {
-  "followers": 1797809,
-  "likes": 113287400,
+  "followers": 1798087,
+  "likes": 113390900,
   "creators": 29
  },
  "creators": {
@@ -40,7 +40,7 @@
    "likes": 2300000
   },
   "coolneliaaa": {
-   "followers": 61700,
+   "followers": 61800,
    "likes": 3500000
   },
   "juliaberglunnd": {
@@ -77,7 +77,7 @@
   },
   "nezzysf": {
    "followers": 22600,
-   "likes": 923800
+   "likes": 924600
   },
   "svea.engstrom": {
    "followers": 18200,
@@ -85,10 +85,10 @@
   },
   "shoppargalet": {
    "followers": 18300,
-   "likes": 530900
+   "likes": 531100
   },
   "alice.almm": {
-   "followers": 7933,
+   "followers": 7931,
    "likes": 476200
   },
   "norvellan": {
@@ -96,12 +96,12 @@
    "likes": 1500000
   },
   "diihhva": {
-   "followers": 7566,
-   "likes": 281700
+   "followers": 7643,
+   "likes": 283900
   },
   "minoue.ranta": {
-   "followers": 3610,
-   "likes": 135600
+   "followers": 3613,
+   "likes": 135900
   },
   "tjejenshemlighet": {
    "followers": 68400,
@@ -120,8 +120,8 @@
    "likes": 2300000
   },
   "olivia3jonsson": {
-   "followers": 83600,
-   "likes": 2100000
+   "followers": 83700,
+   "likes": 2200000
   }
  }
 }
