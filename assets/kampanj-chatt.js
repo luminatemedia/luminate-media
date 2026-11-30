@@ -305,7 +305,11 @@
       var per = /12|ett år|1 år/.test(lag) ? 3 : /6|halvår/.test(lag) ? 2 : /90|tre mån|3 mån/.test(lag) ? 1 : /30|en mån|1 mån/.test(lag) ? 0 : null;
       if (per !== null) { st.spark = per; andrat = true; }
     } else if ((s === 'spark' && /^(ja|japp|jajamän|yes|gärna|garna|absolut)\b/.test(lag)) || (/spark|annons/.test(lag) && !/vad är|hur f/.test(lag) && (st.spark === undefined || st.spark === false))) {
-      st.spark = 'period'; andrat = true;
+      /* Står perioden i samma mening ("Spark Ads i 30 dagar") tas den direkt. Här krävs en enhet,
+         så att "30 000 kr" aldrig läses som 30 dagar. */
+      var p2 = /\b(12|tolv)\s*mån|\b(ett|1)\s*år\b/.test(lag) ? 3 : /\b(6|sex)\s*mån|halvår/.test(lag) ? 2 :
+               /\b90\s*dag|\b(3|tre)\s*mån/.test(lag) ? 1 : /\b30\s*dag|\b(1|en)\s*mån/.test(lag) ? 0 : null;
+      st.spark = p2 === null ? 'period' : p2; andrat = true;
     }
 
     /* 2. Svara. */
@@ -315,6 +319,12 @@
       if (st.klar) return bot(prat);
       if (s === 'amne') return bot(prat + (/intresserade/.test(prat) ? ' Berätta mer, vad säljer ni?' : ' Vad säljer ni?'));
       return nasta(prat);
+    }
+    if (s === 'amne' && fraga) {
+      /* En fråga som inte handlar om kampanjen (vädret, något helt annat): säg det rakt ut och visa vägen till en människa. */
+      return bot('Det kan jag tyvärr inte svara på. Jag bygger kampanjförslag med kreatörer ur vårt nätverk. Berätta vad ni säljer, eller boka ett samtal med oss.', function () {
+        chips([{ text: 'Boka 15 min →', cls: 'kc-go', valj: oppnaBokning }]);
+      });
     }
     if (s === 'amne') {
       st.miss++;
