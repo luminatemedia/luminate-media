@@ -4,8 +4,9 @@
    ordlistor och fasta mönster, och ingenting skickas någonstans. Varje meddelande läses
    efter allt det kan innehålla (ämne, budget, antal videor, Spark Ads), så besökaren kan
    svara i vilken ordning som helst. Priserna kommer från kalkylatorns egna konstanter i
-   index.html (TIERS, SPARK, kmDiscount), så förslaget, kalkylatorn och prissidan visar
-   samma priser. Kalkylatorns tre gratiskreatörer (KM_FREE) tas inte med här.
+   index.html (TIERS, SPARK, kmDiscount). Prissidan får samma konstanter inbyggda av
+   scripts/build_pricing.py, så chatten är densamma på båda sidorna och visar samma priser.
+   Inga gratiskreatörer någonstans (Willem 31 okt och 30 nov 2026).
 */
 (function () {
   'use strict';
@@ -142,7 +143,7 @@
   }
   function avatar(k) {
     if (k.kort) {
-      var img = el('img'); img.src = 'assets/creators/' + k.handle + '.webp'; img.alt = ''; img.width = 48; img.height = 48; img.loading = 'lazy';
+      var img = el('img'); img.src = '/assets/creators/' + k.handle + '.webp'; img.alt = ''; img.width = 48; img.height = 48; img.loading = 'lazy';
       return img;
     }
     return el('span', 'kc-ini', k.name.charAt(0).toUpperCase());
@@ -153,7 +154,6 @@
     var sum = el('p', 'kc-sum', p.creators.length + (p.creators.length === 1 ? ' kreatör' : ' kreatörer') +
       ' · ≈ ' + visn(p.views) + ' visningar');
     sum.appendChild(el('small', '', p.videoCount + ' videor' +
-      (p.free ? ', varav ' + p.free.count * p.videos + ' på köpet' : '') +
       (st.cats.length ? ' · ' + st.cats.map(etikett).join(', ') : '') +
       ' · estimat på varje kreatörs medianvisningar, utan annonsering'));
     c.appendChild(sum);
@@ -163,7 +163,7 @@
       var li = el('li');
       li.appendChild(avatar(k));
       var who = el(k.kort ? 'a' : 'span', 'kc-who');
-      if (k.kort) who.href = 'kreatorer/' + k.handle + '.html';
+      if (k.kort) who.href = '/kreatorer/' + k.handle + '.html';
       who.appendChild(el('b', '', k.name));
       who.appendChild(el('small', '', M.motivering(k, p.labels)));
       li.appendChild(who);
@@ -173,14 +173,6 @@
       li.appendChild(num);
       ul.appendChild(li);
     });
-    if (p.free) {
-      var fl = el('li', 'kc-free');
-      var fw = el('span', 'kc-who'); fw.appendChild(el('b', '', p.free.count + ' mindre kreatörer följer med'));
-      fw.appendChild(el('small', '', 'Ingår alltid, utan kostnad'));
-      fl.appendChild(fw);
-      var fn = el('span', 'kc-num'); fn.appendChild(el('b', '', '0 kr')); fl.appendChild(fn);
-      ul.appendChild(fl);
-    }
     c.appendChild(ul);
 
     var lines = el('div', 'kc-lines');
@@ -340,12 +332,14 @@
   /* ---------- start ---------- */
   function hamta(url) { return fetch(url, { cache: 'no-cache' }).then(function (r) { if (!r.ok) throw new Error(url); return r.json(); }); }
 
-  Promise.all([hamta('data/stats.json'), hamta('data/views.json'), hamta('data/match.json')]).then(function (d) {
-    /* Namn och bild finns för kreatörer med kort på sajten; övriga i nätverket har namn och följare i match.json. */
+  Promise.all([hamta('/data/stats.json'), hamta('/data/views.json'), hamta('/data/match.json'), hamta('/data/creators.json')]).then(function (d) {
+    /* Namn och bild finns för kreatörer med kort på sajten (data/creators.json, samma lista som
+       mediakitsidorna byggs ur); övriga i nätverket har namn och följare i match.json. */
     var kort = {};
+    Object.keys(d[3]).forEach(function (h) { kort[h] = d[3][h].name || null; });
     document.querySelectorAll('.ccard[data-handle]').forEach(function (c) {
       var b = c.querySelector('.cc-info b');
-      kort[c.dataset.handle] = b ? b.textContent : null;
+      if (b) kort[c.dataset.handle] = b.textContent;
     });
     var alla = {};
     Object.keys(kort).concat(Object.keys(d[2].creators)).forEach(function (h) { alla[h] = 1; });
@@ -355,15 +349,12 @@
                followers: (d[0].creators[h] || {}).followers || m.followers || 0,
                median: (d[1].creators[h] || {}).median || m.own || 0 };
     }).filter(function (c) { return c.name; });
-    /* Inga gratiskreatörer i förslag (Willem 31 okt 2026), även om kalkylatorn har KM_FREE. */
-    ctx = { tiers: TIERS, spark: SPARK, discount: kmDiscount, free: { count: 0, views: 0 },
-            creators: creators, match: d[2] };
+    ctx = { tiers: TIERS, spark: SPARK, discount: kmDiscount, creators: creators, match: d[2] };
     bot('Hej! Berätta vad ni säljer, så bygger jag ett kampanjförslag med kreatörer, pris och estimerade visningar.');
   }).catch(function () {
     var m = el('div', 'kc-msg kc-bot', 'Jag kunde inte läsa in nätverkets siffror just nu. ');
-    var a = el('a', '', 'Räkna i kalkylatorn');
-    a.href = '#';
-    a.addEventListener('click', function (e) { e.preventDefault(); if (typeof openProposal === 'function') openProposal(); });
+    var a = el('a', '', 'Se prislistan');
+    a.href = '/priser.html';
     m.appendChild(a);
     m.appendChild(document.createTextNode(' eller boka ett möte, så hjälper vi er direkt.'));
     log.appendChild(m);

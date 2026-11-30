@@ -75,3 +75,7 @@
   .kchat-form button{padding:0 16px}
 }
 @media (prefers-reduced-motion:reduce){.kc-msg,.kc-chips,.kc-card{animation:none}.kc-typing i{animation:none}.kchat-log{scroll-behavior:auto}}
+
+/* Samma chatt på prissidan (scripts/build_pricing.py): sidan saknar startsidans variabler och .vh. */
+.kchat-px{--sans:"Schibsted Grotesk","Helvetica Neue",sans-serif;padding:0;background:none;text-align:left;margin-top:8px}
+.kchat .vh{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}

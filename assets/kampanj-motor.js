@@ -75,7 +75,7 @@
     return { list: list, disc: disc, saved: list * disc / 100, net: list * (1 - disc / 100) };
   }
 
-  /* ctx: { tiers, spark:[{label,up}], discount(videos), free:{count,views},
+  /* ctx: { tiers, spark:[{label,up}], discount(videos),
             creators:[{handle,name,followers,median}], match:{creators:{}, categories:[]} }
      inp: { cats:[], budget:number|null, videos:1|2, spark:false|periodIndex, antal:number|null } */
   function build(inp, ctx) {
@@ -88,11 +88,10 @@
     var labels = {};
     (ctx.match.categories || []).forEach(function (c) { labels[c.key] = c.label; });
 
-    /* ctx.free.count konton (de minsta) kan följa med utan kostnad och prissätts då aldrig.
-       Chatten skickar 0: inga gratiskreatörer i förslag (Willem 31 okt 2026). */
+    /* Inga gratiskreatörer någonstans (Willem 31 okt och 30 nov 2026): alla som föreslås prissätts. */
     var roster = ctx.creators.filter(function (c) { return c.followers > 0 && c.median > 0; })
       .sort(function (a, b) { return b.followers - a.followers; });
-    var betalda = roster.slice(0, Math.max(0, roster.length - ctx.free.count));
+    var betalda = roster;
 
     var kandidater = [];
     betalda.forEach(function (c) {
@@ -136,7 +135,7 @@
     valda.sort(function (a, b) { return (RANG[a.niva] - RANG[b.niva]) || (b.views - a.views); });
 
     var k = kostnad(valda, v, ctx);
-    var views = (valda.reduce(function (s, x) { return s + x.views; }, 0) + (valda.length && ctx.free.count ? ctx.free.views : 0)) * v;
+    var views = valda.reduce(function (s, x) { return s + x.views; }, 0) * v;
 
     /* Spark Ads, ovanpå: rättigheter för de videor som går bäst och en rekommenderad mediebudget. */
     var spark = null;
@@ -167,10 +166,9 @@
     return {
       cats: cats, labels: labels, videos: v, budget: budget,
       creators: valda, kandidater: kandidater.length,
-      free: valda.length && ctx.free.count ? { count: ctx.free.count, views: ctx.free.views } : null,
       list: k.list, disc: k.disc, saved: k.saved, organic: k.net,
       spark: spark, total: k.net,
-      views: views, videoCount: (valda.length + (valda.length ? ctx.free.count : 0)) * v, notes: notes
+      views: views, videoCount: valda.length * v, notes: notes
     };
   }
 

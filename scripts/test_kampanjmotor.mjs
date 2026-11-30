@@ -23,14 +23,13 @@ const spark = [...h.matchAll(/\{label:'([^']+)',\s*up:\.(\d+)\}/g)].map(m => ({ 
 const d = h.match(/return videos>=26\?(\d+) : videos>=20\?(\d+) : videos>=15\?(\d+) : videos>=10\?(\d+) : videos>=6\?(\d+) : videos>=3\?(\d+)/);
 const trappa = [[26, +d[1]], [20, +d[2]], [15, +d[3]], [10, +d[4]], [6, +d[5]], [3, +d[6]]];
 const discount = v => (trappa.find(([t]) => v >= t) || [0, 0])[1];
-const fri = h.match(/const KM_FREE = \{count:(\d+), views:(\d+)\}/);
 const namn = Object.fromEntries([...h.matchAll(/class="ccard" data-handle="([^"]+)"[^>]*>.*?<div class="cc-info"><b>([^<]+)<\/b>/g)].map(m => [m[1], m[2].replace(/&amp;/g, '&')]));
 
 const stats = json('stats.json').creators, views = json('views.json').creators, match = json('match.json');
 /* Samma sammanslagning som i kampanj-chatt.js: kort på sajten + övriga kreatörer i match.json. */
 const alla = [...new Set([...Object.keys(namn), ...Object.keys(match.creators)])];
 const ctx = {
-  tiers, spark, discount, free: { count: 0, views: 0 }, match,   /* som chatten: inga gratiskreatörer */
+  tiers, spark, discount, match,
   creators: alla.map(k => {
     const m = match.creators[k] || {};
     return { handle: k, name: namn[k] || m.name || k, kort: !!namn[k],
@@ -41,11 +40,11 @@ const ctx = {
 let fel = 0;
 const krav = (ok, text) => { if (!ok) { fel++; console.error('FEL: ' + text); } };
 
-krav(tiers.length === 5 && spark.length === 4 && fri, 'priserna gick inte att läsa ur index.html');
+krav(tiers.length === 5 && spark.length === 4, 'priserna gick inte att läsa ur index.html');
+/* Inga gratiskreatörer någonstans (Willem 30 nov 2026). */
+krav(!/KM_FREE|på köpet/.test(h), 'index.html har kvar gratiskreatörer (KM_FREE eller "på köpet")');
 krav(Object.keys(namn).length >= 20, 'kreatörskorten gick inte att läsa ur index.html');
 
-const minsta = [...ctx.creators].filter(c => c.followers > 0 && c.median > 0)
-  .sort((a, b) => a.followers - b.followers).slice(0, ctx.free.count).map(c => c.handle);
 const amnen = match.categories.map(c => c.key);
 const budgetar = [null, 5000, 15000, 30000, 60000, 100000, 250000];
 
@@ -57,7 +56,6 @@ for (const cats of [[], ...amnen.map(a => [a]), ['mode', 'skonhet'], ['har', 'hu
     krav(new Set(p.creators.map(k => k.handle)).size === p.creators.length, `${id}: samma kreatör två gånger`);
     for (const k of p.creators) {
       krav(match.creators[k.handle], `${id}: ${k.handle} saknas i match.json`);
-      krav(!minsta.includes(k.handle), `${id}: ${k.handle} är ett av de minsta kontona och ska inte prissättas`);
       krav(k.name && k.name !== k.handle, `${id}: ${k.handle} saknar namn`);
       krav(k.views >= k.price && k.followers >= 5000, `${id}: ${k.handle} ger under en visning per krona eller har under 5 000 följare`);
       if (cats.length) {
@@ -70,7 +68,7 @@ for (const cats of [[], ...amnen.map(a => [a]), ['mode', 'skonhet'], ['har', 'hu
     krav(p.list === p.creators.reduce((s, k) => s + k.price, 0) * videos, `${id}: listpriset stämmer inte med kreatörerna`);
     krav(p.disc === discount(p.creators.length * videos), `${id}: fel volymrabatt`);
     if (p.spark) krav(p.spark.rights > 0 && p.spark.media > 0 && p.spark.total === p.spark.rights + p.spark.media, `${id}: Spark-rekommendationen stämmer inte`);
-    krav(p.free === null && p.videoCount === p.creators.length * videos, `${id}: gratiskreatörer får inte finnas i förslaget`);
+    krav(p.free === undefined && p.videoCount === p.creators.length * videos, `${id}: gratiskreatörer får inte finnas i förslaget`);
     krav(p.total === p.organic, `${id}: Spark Ads får aldrig räknas in i totalen`);
     if (sp !== false) {
       const utan = M.build({ cats, budget, videos, spark: false }, ctx);
@@ -95,6 +93,10 @@ krav(M.tolkaAmnen('jag vill bygga en kampanj').length === 0, 'tolkaAmnen: en men
 krav(M.tolkaAmnen('vi säljer barnkläder och leksaker').includes('mode'), 'tolkaAmnen: barnkläder');
 krav(match.creators.lunamaarkovic && match.creators.wilmasqvist, 'kreatörer utan kort på sajten ska finnas i match.json');
 krav(!match.creators.ebbasimonsbacka, 'Ebba ska inte föreslås för företag (eget önskemål, beslut 7 sep 2026)');
+/* Willem 30 nov 2026: Julia Limpár och Elina Vesterlund föreslås inte. */
+for (const [h, n] of [['user126282815', 'Julia Limpár'], ['elissves', 'Elina Vesterlund']]) {
+  krav(!match.creators[h] && !Object.values(match.creators).some(c => c.name === n), `${n} ska inte föreslås (Willem 30 nov 2026)`);
+}
 
 if (process.argv.includes('--exempel')) {
   const kr = n => Math.round(n).toLocaleString('sv-SE') + ' kr';
