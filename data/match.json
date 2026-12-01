@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-16",
- "window": "videor publicerade 18 aug–8 nov 2026, lästa 16 nov 2026",
+ "updated": "2026-11-30",
+ "window": "videor publicerade 18 aug–23 nov 2026, lästa 30 nov 2026",
  "method": "organiska videor med bildtext, sorterade per ämne efter bildtexten; median av visningar per kreatör och ämne",
  "categories": [
   {
@@ -38,12 +38,12 @@
  ],
  "creators": {
   "alice.almm": {
-   "own": 3488,
-   "n": 42,
+   "own": 3423,
+   "n": 53,
    "cats": {
     "mode": {
      "n": 4,
-     "med": 3363
+     "med": 3410
     },
     "skonhet": {
      "n": 4,
@@ -51,19 +51,19 @@
     },
     "har": {
      "n": 2,
-     "med": 2651
+     "med": 2780
     },
     "mat": {
-     "n": 5,
-     "med": 6498
+     "n": 6,
+     "med": 5307
     },
     "livsstil": {
-     "n": 9,
-     "med": 3423
+     "n": 11,
+     "med": 3481
     },
     "hem": {
      "n": 2,
-     "med": 2781
+     "med": 2875
     }
    },
    "profil": [
@@ -72,24 +72,24 @@
    ]
   },
   "aotterud": {
-   "own": 61350,
-   "n": 36,
+   "own": 54700,
+   "n": 47,
    "cats": {
     "mode": {
      "n": 2,
-     "med": 57950
+     "med": 59350
     },
     "skonhet": {
      "n": 2,
-     "med": 81400
+     "med": 82700
     },
     "har": {
-     "n": 4,
-     "med": 115800
+     "n": 5,
+     "med": 76700
     },
     "mat": {
      "n": 2,
-     "med": 74000
+     "med": 74400
     },
     "livsstil": {
      "n": 5,
@@ -103,16 +103,20 @@
    ]
   },
   "astridholmstromming": {
-   "own": 19800,
-   "n": 49,
+   "own": 18100,
+   "n": 64,
    "cats": {
     "mode": {
-     "n": 3,
-     "med": 23700
+     "n": 4,
+     "med": 19450
+    },
+    "har": {
+     "n": 2,
+     "med": 12150
     },
     "livsstil": {
-     "n": 2,
-     "med": 24850
+     "n": 3,
+     "med": 35300
     }
    },
    "profil": [
@@ -122,23 +126,23 @@
    ]
   },
   "bellawesterfelt": {
-   "own": 23400,
-   "n": 12,
+   "own": 25250,
+   "n": 14,
    "cats": {},
    "profil": [
     "mode",
     "livsstil"
    ],
    "name": "Bella Westerfelt",
-   "followers": 61061
+   "followers": 60993
   },
   "coolneliaaa": {
-   "own": 94400,
-   "n": 39,
+   "own": 92300,
+   "n": 42,
    "cats": {
     "livsstil": {
-     "n": 1,
-     "med": 218000
+     "n": 2,
+     "med": 120300
     }
    },
    "profil": [
@@ -148,36 +152,36 @@
    ]
   },
   "diihhva": {
-   "own": 8782,
-   "n": 42,
+   "own": 9776,
+   "n": 61,
    "cats": {
     "mode": {
-     "n": 2,
-     "med": 7560
+     "n": 6,
+     "med": 10550
     },
     "skonhet": {
-     "n": 5,
-     "med": 8769
+     "n": 6,
+     "med": 10068
     },
     "har": {
-     "n": 2,
-     "med": 16300
+     "n": 3,
+     "med": 10100
     },
     "mat": {
      "n": 1,
-     "med": 8769
+     "med": 9436
     },
     "traning": {
-     "n": 2,
-     "med": 14076
+     "n": 3,
+     "med": 6121
     },
     "livsstil": {
-     "n": 9,
-     "med": 8153
+     "n": 10,
+     "med": 10438
     },
     "hem": {
      "n": 1,
-     "med": 22500
+     "med": 27500
     }
    },
    "profil": [
@@ -186,8 +190,8 @@
    ]
   },
   "electrakarlsson200": {
-   "own": 53300,
-   "n": 52,
+   "own": 55100,
+   "n": 67,
    "cats": {
     "mode": {
      "n": 1,
@@ -198,16 +202,16 @@
      "med": 45000
     },
     "har": {
-     "n": 1,
-     "med": 98500
+     "n": 4,
+     "med": 184350
     },
     "mat": {
      "n": 1,
-     "med": 26000
+     "med": 30000
     },
     "livsstil": {
-     "n": 4,
-     "med": 61400
+     "n": 5,
+     "med": 55100
     }
    },
    "profil": [
@@ -216,60 +220,40 @@
     "skonhet"
    ]
   },
-  "elissves": {
-   "own": 1214,
-   "n": 22,
-   "cats": {
-    "mode": {
-     "n": 2,
-     "med": 11773
-    },
-    "skonhet": {
-     "n": 2,
-     "med": 4121
-    }
-   },
-   "profil": [
-    "livsstil",
-    "mode"
-   ],
-   "name": "Elina Vesterlund",
-   "followers": 6258
-  },
   "ellaaxman": {
-   "own": 16900,
+   "own": 17400,
    "n": 13,
    "cats": {
     "mat": {
      "n": 2,
-     "med": 65650
+     "med": 66450
     },
     "livsstil": {
      "n": 1,
-     "med": 8301
+     "med": 8800
     }
    },
    "profil": []
   },
   "elsa41612": {
-   "own": 56800,
-   "n": 24,
+   "own": 56250,
+   "n": 26,
    "cats": {
     "mode": {
      "n": 2,
-     "med": 31200
+     "med": 33300
     },
     "skonhet": {
      "n": 1,
-     "med": 69000
+     "med": 69700
     },
     "har": {
      "n": 3,
-     "med": 82700
+     "med": 83400
     },
     "livsstil": {
-     "n": 3,
-     "med": 111300
+     "n": 4,
+     "med": 76950
     }
    },
    "profil": [
@@ -279,24 +263,24 @@
    ]
   },
   "emmalisenz": {
-   "own": 16600,
-   "n": 37,
+   "own": 15650,
+   "n": 48,
    "cats": {
     "mode": {
-     "n": 18,
-     "med": 18400
+     "n": 23,
+     "med": 17000
     },
     "skonhet": {
-     "n": 14,
-     "med": 18900
+     "n": 18,
+     "med": 17950
     },
     "har": {
-     "n": 4,
-     "med": 12079
+     "n": 6,
+     "med": 13154
     },
     "livsstil": {
-     "n": 5,
-     "med": 15300
+     "n": 8,
+     "med": 12650
     }
    },
    "profil": [
@@ -305,107 +289,107 @@
     "skonhet"
    ],
    "name": "Emma-Li",
-   "followers": 44535
+   "followers": 44482
   },
   "filippaiwar2": {
-   "own": 60600,
-   "n": 35,
+   "own": 59650,
+   "n": 42,
    "cats": {
     "mode": {
      "n": 1,
-     "med": 21400
+     "med": 22700
     }
    },
    "profil": [
     "mode"
    ],
    "name": "Filippa Iwar",
-   "followers": 51193
+   "followers": 51490
   },
   "isabellamensahh": {
-   "own": 7987,
-   "n": 60,
+   "own": 7788,
+   "n": 75,
    "cats": {
     "mode": {
-     "n": 9,
-     "med": 10700
+     "n": 11,
+     "med": 14100
     },
     "har": {
      "n": 5,
      "med": 7065
     },
     "livsstil": {
-     "n": 1,
-     "med": 8496
+     "n": 2,
+     "med": 10698
     }
    },
    "profil": []
   },
   "jacquelineekenstedt": {
-   "own": 7210,
-   "n": 50,
+   "own": 7789,
+   "n": 65,
    "cats": {
     "mode": {
      "n": 8,
-     "med": 11351
+     "med": 11629
     },
     "skonhet": {
-     "n": 12,
-     "med": 12600
+     "n": 15,
+     "med": 11300
     },
     "har": {
      "n": 2,
-     "med": 12805
+     "med": 12955
     },
     "hudvard": {
      "n": 1,
-     "med": 3497
+     "med": 3847
     },
     "mat": {
-     "n": 6,
-     "med": 6765
+     "n": 7,
+     "med": 2231
     },
     "livsstil": {
-     "n": 8,
-     "med": 6565
+     "n": 12,
+     "med": 6694
     },
     "hem": {
-     "n": 2,
-     "med": 58450
+     "n": 4,
+     "med": 40600
     }
    },
    "profil": []
   },
   "jessprivatastory": {
-   "own": 10250,
-   "n": 38,
+   "own": 10300,
+   "n": 46,
    "cats": {
     "mode": {
      "n": 5,
-     "med": 19500
+     "med": 21300
     },
     "livsstil": {
-     "n": 5,
-     "med": 16300
+     "n": 6,
+     "med": 18300
     }
    },
    "profil": []
   },
   "juliaberglunnd": {
-   "own": 13900,
-   "n": 17,
+   "own": 13100,
+   "n": 20,
    "cats": {
     "mode": {
      "n": 2,
-     "med": 10896
+     "med": 11257
     },
     "har": {
      "n": 1,
-     "med": 8024
+     "med": 8526
     },
     "livsstil": {
      "n": 4,
-     "med": 10601
+     "med": 10669
     }
    },
    "profil": [
@@ -415,19 +399,27 @@
    ]
   },
   "leabelge_": {
-   "own": 27000,
-   "n": 22,
+   "own": 27950,
+   "n": 26,
    "cats": {
+    "mode": {
+     "n": 1,
+     "med": 48100
+    },
+    "skonhet": {
+     "n": 1,
+     "med": 48100
+    },
     "har": {
      "n": 1,
-     "med": 33900
+     "med": 36400
     }
    },
    "profil": []
   },
   "linneafknahlqvist": {
-   "own": 2123,
-   "n": 52,
+   "own": 2187,
+   "n": 53,
    "cats": {
     "livsstil": {
      "n": 1,
@@ -441,12 +433,12 @@
    ]
   },
   "lovisa.haeger": {
-   "own": 27150,
-   "n": 50,
+   "own": 26300,
+   "n": 55,
    "cats": {
     "mode": {
-     "n": 7,
-     "med": 40500
+     "n": 8,
+     "med": 48000
     },
     "har": {
      "n": 1,
@@ -454,15 +446,15 @@
     },
     "mat": {
      "n": 6,
-     "med": 48350
+     "med": 48850
     },
     "livsstil": {
      "n": 11,
-     "med": 34700
+     "med": 36100
     },
     "hem": {
      "n": 1,
-     "med": 17800
+     "med": 24700
     }
    },
    "profil": [
@@ -470,24 +462,24 @@
    ]
   },
   "lunamaarkovic": {
-   "own": 16000,
-   "n": 25,
+   "own": 13100,
+   "n": 34,
    "cats": {
     "mode": {
-     "n": 2,
-     "med": 13405
+     "n": 3,
+     "med": 10500
     },
     "skonhet": {
-     "n": 2,
-     "med": 14150
+     "n": 3,
+     "med": 10900
     },
     "mat": {
      "n": 2,
-     "med": 17192
+     "med": 17428
     },
     "livsstil": {
      "n": 5,
-     "med": 37800
+     "med": 39000
     }
    },
    "profil": [
@@ -498,28 +490,28 @@
    ]
   },
   "michel1egrwm": {
-   "own": 50850,
-   "n": 44,
+   "own": 48350,
+   "n": 50,
    "cats": {
     "mode": {
-     "n": 25,
-     "med": 54500
+     "n": 28,
+     "med": 54900
     },
     "skonhet": {
-     "n": 17,
-     "med": 51100
+     "n": 19,
+     "med": 50600
     },
     "mat": {
      "n": 1,
-     "med": 26700
+     "med": 28700
     },
     "livsstil": {
-     "n": 6,
-     "med": 48150
+     "n": 8,
+     "med": 44650
     },
     "hem": {
      "n": 2,
-     "med": 54450
+     "med": 58800
     }
    },
    "profil": [
@@ -529,16 +521,16 @@
    ]
   },
   "minoue.ranta": {
-   "own": 3176,
-   "n": 35,
+   "own": 3300,
+   "n": 45,
    "cats": {
     "mode": {
-     "n": 7,
-     "med": 2101
+     "n": 9,
+     "med": 3261
     },
     "har": {
-     "n": 3,
-     "med": 1786
+     "n": 4,
+     "med": 3217
     }
    },
    "profil": [
@@ -547,19 +539,19 @@
   },
   "mirandaomatilda_westerbe": {
    "own": 11300,
-   "n": 17,
+   "n": 22,
    "cats": {
     "mat": {
      "n": 1,
-     "med": 7381
+     "med": 8189
     },
     "traning": {
-     "n": 5,
-     "med": 11300
+     "n": 7,
+     "med": 11800
     },
     "livsstil": {
      "n": 1,
-     "med": 10100
+     "med": 10800
     }
    },
    "profil": [
@@ -568,8 +560,8 @@
    ]
   },
   "nezzysf": {
-   "own": 10600,
-   "n": 13,
+   "own": 7535,
+   "n": 20,
    "cats": {
     "har": {
      "n": 1,
@@ -577,30 +569,30 @@
     },
     "livsstil": {
      "n": 3,
-     "med": 13800
+     "med": 15800
     }
    },
    "profil": []
   },
   "norvellan": {
-   "own": 18450,
-   "n": 32,
+   "own": 16800,
+   "n": 40,
    "cats": {
     "skonhet": {
      "n": 2,
-     "med": 44500
+     "med": 49500
     },
     "har": {
      "n": 1,
-     "med": 24900
+     "med": 25100
     },
     "mat": {
      "n": 1,
-     "med": 22800
+     "med": 23200
     },
     "livsstil": {
-     "n": 2,
-     "med": 49000
+     "n": 3,
+     "med": 49500
     }
    },
    "profil": [
@@ -609,16 +601,16 @@
    ]
   },
   "olivia3jonsson": {
-   "own": 88100,
-   "n": 48,
+   "own": 96800,
+   "n": 55,
    "cats": {
     "mat": {
      "n": 1,
-     "med": 39000
+     "med": 46100
     },
     "traning": {
-     "n": 38,
-     "med": 84200
+     "n": 45,
+     "med": 93200
     }
    },
    "profil": [
@@ -626,31 +618,35 @@
    ]
   },
   "shoppargalet": {
-   "own": 8471,
-   "n": 17,
+   "own": 9190,
+   "n": 21,
    "cats": {
     "mode": {
-     "n": 11,
-     "med": 7225
+     "n": 12,
+     "med": 8259
     },
     "skonhet": {
-     "n": 1,
-     "med": 8105
+     "n": 2,
+     "med": 59629
     },
     "traning": {
      "n": 1,
-     "med": 8471
+     "med": 8971
     },
     "livsstil": {
      "n": 1,
-     "med": 5745
+     "med": 5982
+    },
+    "hem": {
+     "n": 1,
+     "med": 4647
     }
    },
    "profil": []
   },
   "superhemligtmg": {
-   "own": 12850,
-   "n": 40,
+   "own": 12950,
+   "n": 50,
    "cats": {},
    "profil": [
     "livsstil",
@@ -658,16 +654,16 @@
    ]
   },
   "svea.engstrom": {
-   "own": 19300,
-   "n": 11,
+   "own": 13800,
+   "n": 13,
    "cats": {
     "mode": {
      "n": 1,
-     "med": 131100
+     "med": 133500
     },
     "livsstil": {
      "n": 4,
-     "med": 31300
+     "med": 33150
     }
    },
    "profil": [
@@ -678,24 +674,24 @@
    ]
   },
   "tildesundb": {
-   "own": 27650,
-   "n": 50,
+   "own": 28200,
+   "n": 63,
    "cats": {
     "mode": {
      "n": 1,
-     "med": 26300
+     "med": 28100
     },
     "har": {
-     "n": 3,
+     "n": 5,
      "med": 26100
     },
     "hudvard": {
      "n": 1,
-     "med": 59200
+     "med": 60600
     },
     "livsstil": {
-     "n": 2,
-     "med": 63450
+     "n": 4,
+     "med": 50300
     }
    },
    "profil": [
@@ -705,12 +701,12 @@
    ]
   },
   "tjejenshemlighet": {
-   "own": 5050,
-   "n": 2,
+   "own": 2070,
+   "n": 6,
    "cats": {
     "mat": {
      "n": 1,
-     "med": 4568
+     "med": 4786
     }
    },
    "profil": [
@@ -718,20 +714,9 @@
     "mode"
    ]
   },
-  "user126282815": {
-   "own": 8207,
-   "n": 7,
-   "cats": {},
-   "profil": [
-    "livsstil",
-    "mode"
-   ],
-   "name": "Julia Limpár",
-   "followers": 67134
-  },
   "veira.larsson": {
-   "own": 23950,
-   "n": 8,
+   "own": 25150,
+   "n": 10,
    "cats": {},
    "profil": [
     "mode",
@@ -740,29 +725,29 @@
    ]
   },
   "wilmasqvist": {
-   "own": 17600,
-   "n": 43,
+   "own": 20100,
+   "n": 47,
    "cats": {
     "mode": {
      "n": 15,
-     "med": 20300
+     "med": 20700
     },
     "skonhet": {
      "n": 4,
-     "med": 20050
+     "med": 20450
     },
     "har": {
      "n": 4,
-     "med": 17550
+     "med": 18850
     },
     "livsstil": {
      "n": 7,
-     "med": 35600
+     "med": 36100
     }
    },
    "profil": [],
    "name": "Wilma Sjöqvist",
-   "followers": 29263
+   "followers": 29287
   }
  }
 }
