@@ -96,10 +96,6 @@ faq = [
     ("What if one of the biggest creators is booked?",
      f"Then a Top creator ({EN_RANGE(TIERS['topp']['range'])}) takes the place and you pay the difference less. "
      f"With two Top creators the package is {plain_sek(ALT['final'])}."),
-    ("Is the reach guaranteed?",
-     f"We set a floor for the campaign, built on each creator's median over her last 20 videos — about {kviews(P['views'])} views for this package. "
-     "If the campaign does not reach the floor, we add an extra video from one of our smaller creators at no cost. We can promise it because "
-     "we measure every account every night."),
     ("Are the videos marked as advertising?",
      "Yes. Swedish law requires advertising to be clearly marked from the start. Every creator gets a ready caption with the ad marking, "
      "TikTok's branded-content toggle is switched on, and we check both before a video counts as delivered."),
