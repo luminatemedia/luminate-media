@@ -271,3 +271,49 @@ th,td{{border-bottom-color:var(--line)}}
 
 (root / "benchmark.html").write_text(html)
 print(f"benchmark.html byggd — {n_total} kreatörer, {len(rows)} klasser, {datum}")
+
+# ---------------------------------------------------------------------------
+# Startsidans siffror (Willem 3 dec 2026). Följare, likes och räckvidds-FAQ:n i
+# index.html skrivs om varje natt ur samma data som benchmarksidan, så att
+# texten aldrig visar andra siffror än mätningen. Hittas inte en mening skrivs
+# en varning och index.html lämnas orörd; nattjobbet ska inte stoppas av det.
+import re
+
+def _tusental(n):
+    return f"{int(round(n / 1000.0)) * 1000:,}".replace(",", " ")
+
+def bygg_startsidan():
+    p = root / "index.html"
+    h = p.read_text()
+    f = round(S["totals"]["followers"] / 1e5) / 10
+    fol = (f"{f:.1f}".replace(".", ",")).replace(",0", "") + " miljoner följare"
+    lik = int(S["totals"]["likes"] // 5e6 * 5)
+    tiers = [int(x) for x in re.findall(r"views:(\d+)\}", h.split("const TIERS", 1)[-1].split("];", 1)[0])]
+    if big["band"] != "150K+" or small["band"] != "5–20K" or len(tiers) != 5:
+        print("VARNING: startsidans siffror ej uppdaterade (klasserna eller TIERS ändrade)")
+        return
+    faq = (f"Medianen i vårt nätverk är cirka {_tusental(med_views)} visningar per video. "
+           f"Ett konto i toppklassen, över 150K följare, når omkring {_tusental(big['views'])} visningar per video, "
+           f"medan ett mikrokonto på 5–20K följare når omkring {_tusental(small['views'])}. "
+           f"Räckvidd följer alltså inte följarantalet rakt av — vi publicerar hela mätningen öppet på vår benchmarksida. "
+           f"Estimaten i våra paket ligger på {_tusental(min(tiers))}–{_tusental(max(tiers))} visningar per video beroende på kontots storlek.")
+    byten = [
+        (r"\d+(?:,\d)? miljoner följare", fol, 4),
+        (r"över \d+ miljoner likes", f"över {lik} miljoner likes", 1),
+        (r"\d+\+ miljoner likes", f"{lik}+ miljoner likes", 1),
+        (r'<b id="hl-f">[\d,]+M</b>', f'<b id="hl-f">{f:.1f}M</b>'.replace(".", ","), 1),
+        (r'<b id="hl-l">\d+M\+</b>', f'<b id="hl-l">{lik}M+</b>', 1),
+        (r'id="stat-followers" data-target="[\d.]+"([^>]*)>[\d,]+<small>', lambda m: f'id="stat-followers" data-target="{f:.1f}"{m.group(1)}>' + f"{f:.1f}".replace(".", ",") + "<small>", 1),
+        (r'id="stat-likes" data-target="\d+"([^>]*)>\d+<small>', lambda m: f'id="stat-likes" data-target="{lik}"{m.group(1)}>{lik}<small>', 1),
+        (r"Medianen i vårt nätverk är cirka .*?beroende på kontots storlek\.", faq, 2),
+    ]
+    for mönster, ny, antal in byten:
+        h, n = re.subn(mönster, ny if callable(ny) else (lambda m, ny=ny: ny), h)
+        if n != antal:
+            print(f"VARNING: startsidans siffror ej uppdaterade ({mönster!r} hittades {n} gånger, väntat {antal})")
+            return
+    if h != p.read_text():
+        p.write_text(h)
+    print(f"index.html: {fol}, {lik}M+ likes, median {_tusental(med_views)}")
+
+bygg_startsidan()
