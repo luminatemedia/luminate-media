@@ -1,156 +1,156 @@
 {
- "updated": "2026-12-05T13:40:50Z",
+ "updated": "2026-12-06T13:52:43Z",
  "method": "snitt over senaste 20 videos per kreator",
  "fetched_ok": 29,
  "totals": {
   "creators": 29,
-  "avg_views": 49471,
-  "median_views": 35528,
-  "sum_avg_views": 1434674
+  "avg_views": 49325,
+  "median_views": 36380,
+  "sum_avg_views": 1430438
  },
  "creators": {
   "aotterud": {
-   "avg": 76480,
-   "median": 44100,
+   "avg": 77400,
+   "median": 46800,
    "n": 20
   },
   "michel1egrwm": {
-   "avg": 41452,
-   "median": 33150,
+   "avg": 40966,
+   "median": 31900,
    "n": 20
   },
   "veira.larsson": {
-   "avg": 83645,
-   "median": 71800,
+   "avg": 83835,
+   "median": 71900,
    "n": 20
   },
   "lovisa.haeger": {
-   "avg": 34981,
-   "median": 23950,
+   "avg": 34088,
+   "median": 23550,
    "n": 20
   },
   "electrakarlsson200": {
-   "avg": 72615,
-   "median": 36850,
+   "avg": 74385,
+   "median": 37550,
    "n": 20
   },
   "tildesundb": {
-   "avg": 31925,
-   "median": 21450,
+   "avg": 25987,
+   "median": 16650,
    "n": 20
   },
   "elsa41612": {
-   "avg": 88740,
-   "median": 56850,
+   "avg": 89610,
+   "median": 57250,
    "n": 20
   },
   "mirandaomatilda_westerbe": {
-   "avg": 19071,
-   "median": 9877,
+   "avg": 19214,
+   "median": 9923,
    "n": 20
   },
   "coolneliaaa": {
-   "avg": 177790,
-   "median": 85050,
+   "avg": 178460,
+   "median": 85950,
    "n": 20
   },
   "juliaberglunnd": {
-   "avg": 67754,
+   "avg": 68022,
    "median": 19100,
    "n": 20
   },
   "ellaaxman": {
-   "avg": 103112,
+   "avg": 103146,
    "median": 35250,
    "n": 20
   },
   "lunamaarkovic": {
-   "avg": 18916,
-   "median": 10550,
+   "avg": 19137,
+   "median": 10600,
    "n": 20
   },
   "ebbasimonsbacka": {
-   "avg": 57892,
-   "median": 41150,
+   "avg": 59287,
+   "median": 41350,
    "n": 20
   },
   "jessprivatastory": {
-   "avg": 8903,
-   "median": 7223,
+   "avg": 9167,
+   "median": 7434,
    "n": 20
   },
   "jacquelineekenstedt": {
-   "avg": 27514,
-   "median": 12500,
+   "avg": 30144,
+   "median": 13350,
    "n": 20
   },
   "astridholmstromming": {
-   "avg": 16851,
-   "median": 13500,
+   "avg": 16570,
+   "median": 12500,
    "n": 20
   },
   "linneafknahlqvist": {
-   "avg": 2284,
-   "median": 2192,
+   "avg": 2368,
+   "median": 2241,
    "n": 20
   },
   "nezzysf": {
-   "avg": 41480,
-   "median": 9693,
+   "avg": 41665,
+   "median": 9855,
    "n": 20
   },
   "svea.engstrom": {
-   "avg": 47246,
-   "median": 22650,
+   "avg": 47525,
+   "median": 22700,
    "n": 20
   },
   "shoppargalet": {
-   "avg": 48151,
-   "median": 10760,
+   "avg": 48219,
+   "median": 10763,
    "n": 20
   },
   "alice.almm": {
-   "avg": 3991,
-   "median": 3505,
+   "avg": 3599,
+   "median": 3261,
    "n": 20
   },
   "norvellan": {
-   "avg": 17488,
-   "median": 11650,
+   "avg": 17698,
+   "median": 11750,
    "n": 20
   },
   "diihhva": {
-   "avg": 18058,
-   "median": 12150,
+   "avg": 16576,
+   "median": 10185,
    "n": 20
   },
   "minoue.ranta": {
-   "avg": 18822,
-   "median": 4171,
+   "avg": 12376,
+   "median": 4034,
    "n": 20
   },
   "superhemligtmg": {
-   "avg": 19766,
-   "median": 12950,
+   "avg": 19406,
+   "median": 13050,
    "n": 20
   },
   "leabelge_": {
-   "avg": 35528,
-   "median": 33350,
+   "avg": 36380,
+   "median": 33500,
    "n": 20
   },
   "isabellamensahh": {
-   "avg": 19552,
+   "avg": 19639,
    "median": 11400,
    "n": 20
   },
   "olivia3jonsson": {
-   "avg": 172185,
-   "median": 99200,
+   "avg": 173040,
+   "median": 100150,
    "n": 20
   },
   "tjejenshemlighet": {
-   "avg": 62482,
+   "avg": 62529,
    "median": 23900,
    "n": 20
   }
