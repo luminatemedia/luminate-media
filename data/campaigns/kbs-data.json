@@ -1,6 +1,6 @@
 {
  "slug": "kbs",
- "updated": "2026-12-13T19:29:03Z",
+ "updated": "2026-12-14T21:30:15Z",
  "videos": {
   "7685375918554058006": {
    "handle": "ebbasimonsbacka",
@@ -14,7 +14,7 @@
    "handle": "mirandaomatilda_westerbe",
    "name": "Miranda & Matilda Westerberg",
    "caption": "Reklam för Kids Brand Store @kidsbrandstore #kidsbrandstore #foryou #...",
-   "views": 362600,
+   "views": 366400,
    "url": "https://www.tiktok.com/@mirandaomatilda_westerbe/video/7685406230151466262",
    "first_seen": "2026-09-14"
   },
@@ -46,7 +46,7 @@
    "handle": "lunamaarkovic",
    "name": "Luna Markovic",
    "caption": "Reklam för Kids Brand Store #kidsbrandstore #outfitinspo @kidsbrandst...",
-   "views": 414500,
+   "views": 415000,
    "url": "https://www.tiktok.com/@lunamaarkovic/video/7686568475485113622",
    "first_seen": "2026-09-18"
   },
@@ -54,7 +54,7 @@
    "handle": "juliaberglunnd",
    "name": "Julia Berglund",
    "caption": "Reklam för Kids Brand Store @kidsbrandstore #kidsbrandstore #outfitin...",
-   "views": 633300,
+   "views": 644100,
    "url": "https://www.tiktok.com/@juliaberglunnd/video/7686498481736912150",
    "first_seen": "2026-09-18"
   },
@@ -62,7 +62,7 @@
    "handle": "lunamaarkovic",
    "name": "Luna Markovic",
    "caption": "@kidsbrandstore ",
-   "views": 142500,
+   "views": 163200,
    "url": "https://www.tiktok.com/@lunamaarkovic/video/7696102816556846358",
    "first_seen": "2026-10-13"
   },
@@ -70,7 +70,7 @@
    "handle": "mirandaomatilda_westerbe",
    "name": "Miranda & Matilda Westerberg",
    "caption": "Reklam för Kids Brand Store@kidsbrandstore #foryou #foryourpage #twin...",
-   "views": 130500,
+   "views": 131300,
    "url": "https://www.tiktok.com/@mirandaomatilda_westerbe/video/7696073664051039510",
    "first_seen": "2026-10-13"
   },
@@ -102,7 +102,7 @@
    "handle": "filippaiwar2",
    "name": "Filippa Iwar",
    "caption": "Reklam för Kids Brand Store @kidsbrandstore #kidsbrandstore #outfitin...",
-   "views": 236400,
+   "views": 239000,
    "url": "https://www.tiktok.com/@filippaiwar2/video/7696916824050421014",
    "first_seen": "2026-10-16"
   },
@@ -118,7 +118,7 @@
    "handle": "juliaberglunnd",
    "name": "Julia Berglund",
    "caption": "Reklam för Kids Brand Store @kidsbrandstore #outfitinspo #kidsbrandst...",
-   "views": 144700,
+   "views": 146800,
    "url": "https://www.tiktok.com/@juliaberglunnd/video/7698370106317016343",
    "first_seen": "2026-10-20"
   },
@@ -126,7 +126,7 @@
    "handle": "lunamaarkovic",
    "name": "Luna Markovic",
    "caption": "Reklam @kidsbrandstore mysig outfit☺️☺️",
-   "views": 7185,
+   "views": 7315,
    "url": "https://www.tiktok.com/@lunamaarkovic/video/7710214697114537238",
    "first_seen": "2026-11-20"
   },
@@ -134,7 +134,7 @@
    "handle": "ebbasimonsbacka",
    "name": "Ebba Simonsbacka",
    "caption": "Reklam för Kids Brand Store💗@kidsbrandstore #KidsBrandStore ",
-   "views": 27400,
+   "views": 27600,
    "url": "https://www.tiktok.com/@ebbasimonsbacka/video/7710548208526576918",
    "first_seen": "2026-11-22"
   },
@@ -142,7 +142,7 @@
    "handle": "mirandaomatilda_westerbe",
    "name": "Miranda & Matilda Westerberg",
    "caption": "Reklam för kids brand store @kidsbrandstore #twins #foryourpage #foryou ",
-   "views": 39600,
+   "views": 40100,
    "url": "https://www.tiktok.com/@mirandaomatilda_westerbe/video/7711367128636525846",
    "first_seen": "2026-11-23"
   },
@@ -150,7 +150,7 @@
    "handle": "juliaberglunnd",
    "name": "Julia Berglund",
    "caption": "Reklam för Kids Brand Store @kidsbrandstore #outfitinspo ",
-   "views": 4505,
+   "views": 4624,
    "url": "https://www.tiktok.com/@juliaberglunnd/video/7711402030325173526",
    "first_seen": "2026-11-24"
   },
@@ -158,7 +158,7 @@
    "handle": "filippaiwar2",
    "name": "Filippa Iwar",
    "caption": "Reklam för @kidsbrandstore 🫶🏼✨",
-   "views": 50000,
+   "views": 50800,
    "url": "https://www.tiktok.com/@filippaiwar2/video/7711783051688217878",
    "first_seen": "2026-11-25"
   },
@@ -166,7 +166,7 @@
    "handle": "tildesundb",
    "name": "Tilde Sundberg",
    "caption": "[Reklam för @kidsbrandstore] Vems outfit gillade ni mest? ",
-   "views": 35400,
+   "views": 36200,
    "url": "https://www.tiktok.com/@tildesundb/video/7713654964840647958",
    "first_seen": "2026-11-30"
   }
@@ -696,6 +696,11 @@
    "date": "2026-12-13",
    "videos": 21,
    "views": 3814958
+  },
+  {
+   "date": "2026-12-14",
+   "videos": 21,
+   "views": 3858807
   }
  ]
 }
