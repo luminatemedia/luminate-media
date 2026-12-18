@@ -187,14 +187,14 @@ FAQ = [
  ("Varför kostar en kreatör mer än en annan?",
   "Vi prissätter på vad kontot faktiskt levererar, inte på följarantal. En kreatör med färre följare men högre snittvisningar kan kosta mer än en större kreatör som presterar sämre. Siffrorna hämtas från TikTok varje natt och räknas som snittet över de senaste 20 videorna."),
  ("Vad kostar Spark Ads?",
-  f"Spark Ads-rättigheter är ett påslag på kreatörens grundpris: +{SPARK[0]['up']} % för {SPARK[0]['label']} upp till +{SPARK[-1]['up']} % för {SPARK[-1]['label']}. Ni köper dem först efter publicering, när ni sett vilka videor som presterat organiskt. Mediebudgeten betalar ni själva i ert eget annonskonto. I höstkampanjen 2026 gav Spark Ads 3,1 gånger den organiska räckvidden på en vecka."),
+  f"Spark Ads-rättigheter är ett påslag på kreatörens grundpris: +{SPARK[0]['up']} % för {SPARK[0]['label']} upp till +{SPARK[-1]['up']} % för {SPARK[-1]['label']}. Ni köper dem först efter publicering, när ni sett vilka videor som presterat organiskt. Mediebudgeten betalar ni själva i ert eget annonskonto."),
  ("Vilka paket finns det?",
   "Tre exempelpaket, räknade på prislistan: " + ", ".join(f"{p['name']} med {p['paid']} videor för {kr(p['final'])}" for p in PAKET)
   + f". I det största ingår {FREE_N} mindre kreatörer utan kostnad. Alla priser är exklusive moms, och mixen av kreatörer anpassas efter er."),
  ("Finns det någon minsta beställning?",
   f"Nej. Ni kan boka en enskild video. Prisbilden blir dock bättre per video ju fler ni bokar, och i vårt största paket ingår {FREE_N} mindre kreatörer utan kostnad."),
  ("Vad kostar det jämfört med att köpa annonsräckvidd?",
-  "Publicerade CPM-nivåer för TikTok-annonsering 2026 ligger på ungefär 4–13 USD per 1 000 visningar. Organisk räckvidd genom creators har i våra kampanjer legat väsentligt under det, samtidigt som en rekommendation från en kreatör bär en trovärdighet en annons inte har. När vi lade Spark Ads på kampanjvideorna hösten 2026 kostade ett klick 0,75 kr mot runt 10 kr i branschsnitt."),
+  "Publicerade CPM-nivåer för TikTok-annonsering 2026 ligger på ungefär 4–13 USD per 1 000 visningar. Organisk räckvidd genom creators har i våra kampanjer legat väsentligt under det, samtidigt som en rekommendation från en kreatör bär en trovärdighet en annons inte har."),
 ]
 faq_html = "\n".join(f'''    <div class="faq-item">
       <h3>{q}</h3>
@@ -485,7 +485,6 @@ th,td{{border-bottom-color:var(--line)}}
   </table>
   </div>
   <p class="note">Mediebudgeten betalar ni själva i ert eget annonskonto och äger den fullt ut. Vill ni att vi sätter upp och optimerar kampanjerna tar vi 15 % av mediespenden.</p>
-  <p class="note">I vår höstkampanj 2026 gav Spark Ads 3,1 gånger den organiska räckvidden på en vecka. Ett klick kostade 0,75 kr mot runt 10 kr i branschsnitt, och en tittare som stannade i sex sekunder 0,06 kr — under TikToks eget pris för en vanlig visning.</p>
 
   <p class="note">Visningarna i paketen är estimat byggda på varje klass faktiska medianvisningar, inte på löften. Räkna på ert eget upplägg i kalkylatorn på startsidan — den använder exakt samma siffror som den här sidan.</p>
   <p class="note">Lanserar ni ett utländskt varumärke i Sverige? Vårt färdiga paket <a href="/market-entry.html">Swedish Market Entry</a> (på engelska) bygger på samma priser: 2 av de största kreatörerna, 3 stora och 5 mellankreatörer.</p>
