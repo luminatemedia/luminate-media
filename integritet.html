@@ -246,6 +246,9 @@ footer{background:var(--plum)}
 .doc table{width:100%;border-collapse:collapse;font-size:15px;margin:8px 0 16px}
 .doc th,.doc td{text-align:left;vertical-align:top;padding:10px 8px;border-bottom:1px solid rgba(0,0,0,.1)}
 .doc .tw{overflow-x:auto}
+.doc h3{font-size:17px;margin:26px 0 8px}
+.doc code{font-size:13.5px;overflow-wrap:break-word}
+.doc hr{border:0;border-top:1px solid var(--line);margin:56px 0 40px}
 .back{display:inline-block;margin:24px 20px 0;font-size:15px}
 </style>
 </head>
@@ -253,7 +256,7 @@ footer{background:var(--plum)}
 <a class="back" href="/">← Luminate Media</a>
 <main class="doc" id="main">
 <h1>Integritet och cookies</h1>
-<p class="upd">Gäller luminatemedia.se och appen Luminate · Uppdaterad 6 december 2026</p>
+<p class="upd">Gäller luminatemedia.se och appen Luminate · Uppdaterad 22 december 2026 · <a href="#tiktok-en">TikTok data in English</a></p>
 
 <h2>Vem ansvarar för dina uppgifter</h2>
 <p>Luminate Media, org.nr 969804-5599, Raketgatan 12, 224 57 Lund, är personuppgiftsansvarig. Frågor om dina uppgifter skickar du till <a href="mailto:hello@luminatemedia.se">hello@luminatemedia.se</a>.</p>
@@ -277,13 +280,51 @@ footer{background:var(--plum)}
 <tr><td>Du börjar använda appen</td><td>Födelsedatum, och om du är under 18 en vårdnadshavares mejladress och godkännande</td><td>Veta om en vårdnadshavare behöver godkänna att du samarbetar med märken via oss (ett godkännande gäller alla samarbeten tills du fyller 18)</td><td>Avtal och rättslig förpliktelse</td></tr>
 <tr><td>Du ska få produkter skickade</td><td>Leveransadress och storlekar</td><td>Skicka produkterna</td><td>Avtal</td></tr>
 <tr><td>Du laddar upp eller lämnar in material</td><td>Videor, bilder, manus, länkar och meddelanden till oss</td><td>Granska och leverera samarbetet till kunden</td><td>Avtal</td></tr>
-<tr><td>Du kopplar ditt TikTok-konto, eller publicerar en samarbetsvideo</td><td>Följare, gillningar och statistik för dina videor</td><td>Visa din statistik och följa upp samarbeten</td><td>Avtal och berättigat intresse</td></tr>
+<tr><td>Du kopplar ditt TikTok-konto</td><td>Profil, följare, gillningar och statistik för dina offentliga videor (<a href="#tiktok">mer om TikTok</a>)</td><td>Visa din statistik och följa upp samarbeten</td><td>Samtycke</td></tr>
+<tr><td>Du publicerar en samarbetsvideo</td><td>Offentliga siffror för videon och ditt TikTok-konto</td><td>Följa upp samarbeten</td><td>Berättigat intresse</td></tr>
 <tr><td>Du slår på notiser</td><td>En notistoken för din telefon eller webbläsare</td><td>Skicka notiser om dina samarbeten</td><td>Samtycke (du kan stänga av dem när som helst)</td></tr>
 <tr><td>Du använder appen</td><td>Vad du gör i appen, tidpunkt, IP-adress och enhetstyp</td><td>Säkerhet, felsökning och för att förbättra appen</td><td>Berättigat intresse</td></tr>
 <tr><td>Vi skickar påminnelser</td><td>Telefonnummer och sms-text</td><td>Påminna om datum i dina samarbeten</td><td>Avtal</td></tr>
 </tbody></table></div>
 <p><b>Var uppgifterna finns:</b> databas och filer hos Supabase i EU (Stockholm), appen körs hos Vercel, mejl skickas via Resend och Google Workspace, sms via 46elks, notiser via Apple och webbläsarens push-tjänst. Vi använder AI-tjänster (Anthropic) för att sortera inkommande förfrågningar och ta fram utkast som en människa går igenom. Vi säljer aldrig dina uppgifter.</p>
 <p><b>Radera ditt konto:</b> i appen under Min profil → Radera mitt konto. Kontot stängs direkt och vi raderar dina uppgifter inom 30 dagar. Avtal och fakturor som bokföringslagen kräver att vi sparar behåller vi så länge lagen säger. Du kan också mejla <a href="mailto:hello@luminatemedia.se">hello@luminatemedia.se</a>.</p>
+
+<section id="tiktok">
+<h2>Ditt TikTok-konto i appen</h2>
+<p>Du väljer själv om du vill koppla TikTok. Du trycker på "Koppla TikTok" i appen och godkänner på TikToks egen sida. Vi ser aldrig ditt TikTok-lösenord. Du kan använda appen och göra samarbeten utan att koppla.</p>
+<h3>Vad vi läser</h3>
+<div class="tw"><table>
+<thead><tr><th>Behörighet hos TikTok</th><th>Vad vi får</th><th>Varför</th></tr></thead>
+<tbody>
+<tr><td>Grundprofil (<code>user.info.<wbr>basic</code>)</td><td>TikToks id för ditt konto, visningsnamn, profilbild</td><td>Känna igen ditt konto, visa det för dig i appen och låta dig logga in med TikTok</td></tr>
+<tr><td>Profil (<code>user.info.<wbr>profile</code>)</td><td>Användarnamn</td><td>Koppla kontot och videorna till dig</td></tr>
+<tr><td>Statistik (<code>user.info.<wbr>stats</code>)</td><td>Antal följare, konton du följer, gillningar totalt och videor</td><td>Visa din utveckling och hålla ditt mediakit rätt</td></tr>
+<tr><td>Offentliga videor (<code>video.list</code>)</td><td>Högst dina 60 senaste offentliga videor: id, länk, bildtext, publiceringstid, längd och antal visningar, gillningar, kommentarer och delningar</td><td>Visa din statistik och följa upp samarbeten</td></tr>
+</tbody></table></div>
+<p>Vi får inte ditt lösenord, dina direktmeddelanden, utkast, privata videor, texten i kommentarer eller uppgifter om din publik. Vi kan inte publicera, ändra eller ta bort något på ditt konto. Vi läser uppgifterna när du kopplar kontot, när du loggar in med TikTok och sedan en gång om dagen.</p>
+<p><b>Rättslig grund:</b> ditt samtycke. Du kan ta tillbaka det när som helst.</p>
+<h3>Vem som ser uppgifterna</h3>
+<ul>
+<li><b>Du</b> ser din egen statistik. Andra kreatörer ser den inte i appen.</li>
+<li><b>Teamet på Luminate</b> ser den för att sköta dina samarbeten.</li>
+<li><b>Märken</b> får aldrig tillgång till ditt TikTok-konto. Ett märke kan se siffror i ditt mediakit och i rapporten om ett samarbete du gjort med dem, till exempel följare, visningar och engagemang.</li>
+<li><b>Leverantörer</b> som behandlar uppgifterna åt oss: Supabase (databas i Stockholm), Vercel (kör appen) och Anthropic (AI som hjälper teamet, och då kan få ditt namn, användarnamn och din statistik).</li>
+</ul>
+<p>Vi säljer aldrig uppgifterna och använder dem inte för att rikta reklam till dig.</p>
+<h3>Så skyddar vi uppgifterna</h3>
+<p>Allt skickas krypterat. Åtkomstnycklarna från TikTok sparas krypterade, används bara på våra servrar och visas aldrig i appen.</p>
+<h3>Koppla från</h3>
+<ul>
+<li>I appen: öppna Statistik och tryck på "Koppla från TikTok". Då avslutar vi åtkomsten hos TikTok och raderar direkt nycklarna, profiluppgifterna och mätvärdena vi hämtat genom kopplingen. Siffror som redan står i ditt mediakit ligger kvar tills de ändras.</li>
+<li>I TikTok: ta bort Luminate bland anslutna appar i inställningarna. Då kan vi inte läsa nya uppgifter. Vill du också att vi raderar det vi har kopplar du från i appen eller mejlar oss.</li>
+<li>Via mejl: skriv till <a href="mailto:hello@luminatemedia.se">hello@luminatemedia.se</a>.</li>
+</ul>
+<p>Vi sparar uppgifterna så länge TikTok är kopplat. Raderar du ditt konto kopplas TikTok från samtidigt.</p>
+<h3>Offentliga siffror utan koppling</h3>
+<p>För kreatörer vi jobbar med läser vi också siffror som är offentliga på TikTok: följare, gillningar, antal videor, bildtexter, visningar, gillningar, kommentarer, delningar och sparningar. Det gör vi för att följa upp samarbeten och visa vårt nätverk. Den rättsliga grunden är berättigat intresse. Läsningen hänger inte ihop med kopplingen och slutar därför inte när du kopplar från, men du kan invända mot den genom att mejla oss.</p>
+<h3>Om du är under 18</h3>
+<p>Appen är inte för barn under 13 år. Är du under 18 ska en vårdnadshavare godkänna att du samarbetar med märken via oss. Kopplar du TikTok kan vi se din profil, dina offentliga videor och hur många som har tittat och gillat. Vi kan inte se dina meddelanden eller lägga upp något. Du får säga nej, och du kan koppla från när du vill. En vårdnadshavare kan mejla oss för att få veta vad vi har sparat eller få det raderat.</p>
+</section>
 
 <h2>Cookies och mätning</h2>
 <p><b>Nödvändigt:</b> vi sparar ditt cookieval i webbläsaren så att vi inte frågar igen.</p>
@@ -305,6 +346,46 @@ footer{background:var(--plum)}
 <h2>Dina rättigheter</h2>
 <p>Du har rätt att få veta vilka uppgifter vi har om dig, att få fel rättade, att få uppgifter raderade, att begränsa eller invända mot behandlingen, att få ut dina uppgifter och att när som helst återkalla ett samtycke. Mejla <a href="mailto:hello@luminatemedia.se">hello@luminatemedia.se</a> så svarar vi inom en månad.</p>
 <p>Tycker du att vi hanterar dina uppgifter fel kan du klaga hos Integritetsskyddsmyndigheten, <a href="https://www.imy.se" rel="noopener">imy.se</a>.</p>
+<hr>
+<section id="tiktok-en" lang="en">
+<h2>Your TikTok account in the Luminate app</h2>
+<p>Luminate Media, org. no. 969804-5599, Raketgatan 12, 224 57 Lund, Sweden, is the data controller. Contact: <a href="mailto:hello@luminatemedia.se">hello@luminatemedia.se</a>.</p>
+<p>Connecting TikTok is your choice. You press "Koppla TikTok" (Connect TikTok) in the app and approve on TikTok's own page. We never see your TikTok password. You can use the app and take part in collaborations without connecting.</p>
+<h3>What we read</h3>
+<div class="tw"><table>
+<thead><tr><th>TikTok permission</th><th>What we get</th><th>Why</th></tr></thead>
+<tbody>
+<tr><td>Basic profile (<code>user.info.<wbr>basic</code>)</td><td>TikTok's ID for your account, display name, profile picture</td><td>Recognise your account, show it to you in the app and let you log in with TikTok</td></tr>
+<tr><td>Profile (<code>user.info.<wbr>profile</code>)</td><td>Username</td><td>Match the account and its videos to you</td></tr>
+<tr><td>Statistics (<code>user.info.<wbr>stats</code>)</td><td>Number of followers, accounts you follow, total likes and videos</td><td>Show your development and keep your media kit correct</td></tr>
+<tr><td>Public videos (<code>video.list</code>)</td><td>Up to your 60 most recent public videos: ID, link, caption, publication time, length and the number of views, likes, comments and shares</td><td>Show your statistics and follow up collaborations</td></tr>
+</tbody></table></div>
+<p>We do not get your password, direct messages, drafts, private videos, the text of comments or data about your audience. We cannot post, change or delete anything on your account. We read the data when you connect, when you log in with TikTok and then once a day.</p>
+<p><b>Legal basis:</b> your consent. You can withdraw it at any time.</p>
+<h3>Who sees the data</h3>
+<ul>
+<li><b>You</b> see your own statistics. Other creators cannot see them in the app.</li>
+<li><b>Luminate's team</b> sees them in order to work with your collaborations.</li>
+<li><b>Brands</b> never get access to your TikTok account. A brand can see figures in your media kit and in the report about a collaboration you did with it, for example followers, views and engagement.</li>
+<li><b>Suppliers</b> that process the data for us: Supabase (database in Stockholm), Vercel (runs the app) and Anthropic (AI that helps our team, and may then receive your name, username and statistics).</li>
+</ul>
+<p>We never sell the data and do not use it for advertising aimed at you.</p>
+<h3>How we protect the data</h3>
+<p>Everything is sent encrypted. The access tokens from TikTok are stored encrypted, used only on our servers and never shown in the app.</p>
+<h3>Disconnecting</h3>
+<ul>
+<li>In the app: open Statistik and press "Koppla från TikTok" (Disconnect TikTok). We end the access at TikTok and immediately delete the tokens, the profile data and the measurements we fetched through the connection. Figures already in your media kit stay until they are changed.</li>
+<li>In TikTok: remove Luminate from connected apps in your settings. We can then no longer read new data. If you also want us to delete what we have, disconnect in the app or email us.</li>
+<li>By email: write to <a href="mailto:hello@luminatemedia.se">hello@luminatemedia.se</a>.</li>
+</ul>
+<p>We keep the data for as long as TikTok is connected. If you delete your account, TikTok is disconnected at the same time.</p>
+<h3>Public figures without a connection</h3>
+<p>For creators we work with we also read figures that are public on TikTok: followers, likes, number of videos, captions, views, likes, comments, shares and saves. We do this to follow up collaborations and show our network. The legal basis is legitimate interest. This does not depend on the connection and therefore does not stop when you disconnect, but you can object to it by emailing us.</p>
+<h3>If you are under 18</h3>
+<p>The app is not for children under 13. If you are under 18, a guardian must approve that you work with brands through us. If you connect TikTok, we can see your profile, your public videos and how many people watched and liked them. We cannot see your messages or post anything. You can say no, and you can disconnect whenever you want. A guardian can email us to ask what we hold or have it deleted.</p>
+<h3>Your rights</h3>
+<p>You can access, correct, delete, restrict or move your data, object to how we use it and withdraw consent. Email <a href="mailto:hello@luminatemedia.se">hello@luminatemedia.se</a> and we answer within one month. You can complain to the Swedish Authority for Privacy Protection, imy.se.</p>
+</section>
 </main>
 <footer>
   <svg viewBox="0 0 400 435" aria-hidden="true"><g transform="translate(0,435) scale(0.1,-0.1)"><path fill="currentColor" d="M62 2174 l3 -2119 1230 -2 c677 -2 1243 1 1259 5 29 8 29 8 -140 183 -93 96 -232 240 -309 320 l-140 147 -655 1 -655 0 -3 1499 -2 1500 -291 288 c-159 159 -292 291 -295 293 -2 2 -3 -949 -2 -2115z M3694 2953 c-136 -142 -386 -400 -554 -573 -168 -173 -387 -399 -485 -502 -98 -104 -182 -188 -185 -188 -4 0 -42 37 -86 83 -517 538 -911 945 -1141 1177 l-243 245 0 -459 0 -458 88 -92 c48 -51 247 -261 442 -467 315 -331 791 -834 891 -941 49 -53 20 -76 400 329 189 202 390 414 446 472 l102 106 1 -811 0 -812 23 -6 c12 -3 142 -6 290 -6 l267 0 0 1580 c0 869 -2 1580 -4 1580 -2 0 -115 -116 -252 -257z"/></g></svg>
@@ -312,6 +393,7 @@ footer{background:var(--plum)}
     <a href="/">Startsidan</a>
     <a href="/affiliate">Affiliate</a>
     <a href="/kreator.html">För kreatörer</a>
+    <a href="/villkor.html">Användarvillkor</a>
   </div>
   <div class="fl">
     <span>© 2026 Luminate Media · Org.nr 969804-5599</span>
