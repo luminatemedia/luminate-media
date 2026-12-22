@@ -158,7 +158,7 @@
    "name": "Vad kostar influencer marketing i Sverige?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Priset sätts per kreatör och video. Hos oss kostar en video mellan 2 900 kr för ett mikrokonto och 9 300 kr för ett av de största kontona, och priset sjunker per video när ni bokar fler. En kampanj med fem kreatörer landar typiskt runt 32 000 kr organiskt. Ni kan räkna ut ert eget pris direkt i kalkylatorn på den här sidan utan att prata med en säljare först."
+    "text": "Vi tar fram en offert utifrån ert mål, valet av kreatörer, antalet filmer och vilka rättigheter ni behöver. Ni får ett totalpris innan ni bestämmer er."
    }
   },
   {
@@ -190,7 +190,7 @@
    "name": "Vad är Spark Ads?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Spark Ads innebär att ni annonserar med kreatörens organiska video från ert eget annonskonto, med hennes namn och engagemang kvar. Hos oss köps rättigheterna först efter publicering — ni har 14 dagar på er att välja vilka videor ni vill förstärka, med de organiska siffrorna framför er. Påslaget är 25 % av grundpriset för 30 dagar och upp till 90 % för ett år."
+    "text": "Med Spark Ads kan ni annonsera med kreatörens video från ert eget TikTok-konto. Vi kommer överens om användningstid och kostnad i offerten."
    }
   },
   {
@@ -735,134 +735,6 @@ footer .label{color:rgba(255,255,255,.5)}
 }
 body.bm-open{overflow:hidden}
 
-/* ---------- campaign builder ---------- */
-.km-panel{
-  position:absolute;left:50%;top:50%;transform:translate(-50%,-48%) scale(.97);
-  width:min(760px,94vw);max-height:min(860px,92svh);
-  background:linear-gradient(180deg,var(--plum) 0%,var(--plum-2) 100%);
-  color:var(--white);
-  border-radius:24px;overflow:hidden;
-  display:flex;flex-direction:column;
-  box-shadow:0 40px 120px rgba(0,0,0,.5);
-  opacity:0;transition:opacity .35s var(--ease), transform .35s var(--ease);
-}
-.bmodal.show .km-panel{opacity:1;transform:translate(-50%,-50%) scale(1)}
-.km-body{flex:1;overflow-y:auto;padding:clamp(22px,4vw,36px)}
-.km-intro{color:rgba(255,255,255,.72);font-size:15px;font-weight:500;margin-bottom:26px;max-width:520px}
-.km-field{margin-bottom:24px}
-.km-field .f-label{color:rgba(231,153,156,.95)}
-.km-count-row{display:flex;align-items:center;gap:18px}
-.km-count-row input[type="range"]{flex:1;accent-color:var(--pink);height:6px}
-.km-count-out{
-  font-family:var(--black);font-size:26px;min-width:2.2ch;text-align:center;
-  color:var(--pink);
-}
-.km-toggle{display:flex;gap:10px;flex-wrap:wrap}
-.km-toggle button{
-  flex:1;min-width:120px;
-  padding:13px 12px;
-  background:rgba(255,255,255,.06);
-  border:1px solid rgba(231,153,156,.35);
-  border-radius:999px;
-  color:var(--white);
-  font-family:var(--black);font-size:11.5px;letter-spacing:.08em;text-transform:uppercase;
-  cursor:pointer;
-  transition:background .3s var(--ease), color .3s var(--ease), border-color .3s var(--ease);
-}
-.km-toggle button:hover{border-color:var(--pink)}
-.km-toggle button.selected{background:var(--pink);color:var(--plum);border-color:var(--pink)}
-.km-budget-input{
-  width:100%;padding:15px 18px;
-  background:rgba(255,255,255,.06);
-  border:1px solid rgba(231,153,156,.35);
-  border-radius:14px;color:var(--white);
-  font-family:var(--sans);font-size:16px;font-weight:500;outline:none;
-  transition:border-color .3s var(--ease);
-}
-.km-budget-input::placeholder{color:rgba(255,255,255,.35)}
-.km-budget-input:focus{border-color:var(--pink)}
-.km-two{display:grid;grid-template-columns:1fr 1fr;gap:14px}
-@media (max-width:560px){.km-two{grid-template-columns:1fr}}
-.km-periods{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
-.km-periods[hidden]{display:none}
-.km-periods button{
-  flex:1;min-width:88px;padding:11px 8px;
-  background:rgba(255,255,255,.05);border:1px solid rgba(231,153,156,.28);border-radius:999px;
-  color:rgba(255,255,255,.8);font-size:11.5px;font-weight:700;letter-spacing:.06em;cursor:pointer;
-  transition:background .3s var(--ease),color .3s var(--ease),border-color .3s var(--ease);
-}
-.km-periods button:hover{border-color:var(--pink)}
-.km-periods button.selected{background:rgba(231,153,156,.9);color:var(--plum);border-color:var(--pink)}
-.km-hint{margin-top:12px;font-size:12.5px;color:rgba(255,255,255,.55);max-width:520px}
-.km-priceline.km-spark{color:var(--white)}
-.km-generate{width:100%;text-align:center;background:var(--pink);color:var(--plum);border:none;cursor:pointer;margin-top:6px}
-.km-genanim{
-  display:flex;align-items:center;justify-content:center;min-height:260px;
-  font-family:var(--black);font-size:15px;letter-spacing:.12em;text-transform:uppercase;
-  color:var(--pink);
-  animation:kmPulse 1.1s ease-in-out infinite;
-}
-@keyframes kmPulse{0%,100%{opacity:.45}50%{opacity:1}}
-.km-mixrow{
-  display:flex;align-items:baseline;gap:12px;
-  padding:12px 0;border-bottom:1px solid rgba(231,153,156,.18);
-  font-weight:500;font-size:15px;
-}
-.km-mixrow:first-of-type{border-top:1px solid rgba(231,153,156,.18)}
-.km-mixrow b{font-family:var(--black);font-size:17px;color:var(--pink);min-width:2ch}
-.km-mixrow span{color:rgba(255,255,255,.85)}
-.km-mixrow small{margin-left:auto;color:rgba(255,255,255,.5);font-size:12.5px;white-space:nowrap}
-.km-minigrid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:22px 0}
-.km-mini{
-  background:rgba(255,255,255,.05);border:1px solid rgba(231,153,156,.22);
-  border-radius:16px;padding:16px 18px;
-}
-.km-mini b{font-family:var(--black);font-size:clamp(18px,3vw,24px);display:block}
-.km-mini span{font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:rgba(255,255,255,.55)}
-.km-pricebox{
-  background:rgba(231,153,156,.10);
-  border:1px solid rgba(231,153,156,.35);
-  border-radius:18px;padding:20px 22px;margin:6px 0 18px;
-}
-.km-priceline{display:flex;justify-content:space-between;gap:14px;font-size:14.5px;font-weight:500;color:rgba(255,255,255,.75);padding:4px 0}
-.km-priceline s{opacity:.75}
-.km-priceline.km-disc{color:var(--pink);font-weight:700}
-.km-total{
-  display:flex;justify-content:space-between;align-items:baseline;gap:14px;
-  border-top:1px solid rgba(231,153,156,.3);margin-top:10px;padding-top:12px;
-}
-.km-total b{font-family:var(--black);font-size:clamp(24px,4.5vw,34px);color:var(--white)}
-.km-total span{font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--pink)}
-.km-save{
-  display:inline-block;
-  background:var(--pink);color:var(--plum);
-  font-family:var(--black);font-size:12px;letter-spacing:.06em;text-transform:uppercase;
-  padding:10px 18px;border-radius:999px;margin-bottom:18px;
-}
-.km-why{list-style:none;margin:0 0 18px;padding:0}
-.km-why li{
-  position:relative;padding:7px 0 7px 26px;
-  font-size:14.5px;font-weight:500;color:rgba(255,255,255,.85);
-}
-.km-why li::before{content:"✦";position:absolute;left:2px;color:var(--pink)}
-.km-note{font-size:12px;color:rgba(255,255,255,.45);margin-bottom:22px;max-width:560px}
-.km-ctas{display:flex;gap:12px;flex-wrap:wrap}
-.km-ctas .book{background:var(--pink);color:var(--plum)}
-.km-ctas .book.ghost{background:transparent;color:var(--white);box-shadow:inset 0 0 0 2px rgba(231,153,156,.7)}
-.km-ctas .book.ghost:hover{background:rgba(231,153,156,.14)}
-.km-back-link{
-  display:inline-block;margin-top:18px;
-  font-size:11px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;
-  color:rgba(255,255,255,.55);cursor:pointer;background:none;border:none;
-  transition:color .3s var(--ease);
-}
-.km-back-link:hover{color:var(--pink)}
-.km-adapt{font-size:12.5px;font-weight:700;color:var(--pink);margin:-14px 0 20px}
-@media (max-width:640px){
-  .km-panel{width:100vw;height:100svh;max-height:100svh;border-radius:0}
-  .km-minigrid{grid-template-columns:1fr}
-}
-
 /* ---------- serif-accenter ---------- */
 .acc, .stats h2 mark, .contact h2 mark{
   font-family:"Instrument Serif", Georgia, serif;
@@ -1143,7 +1015,7 @@ nav.scrolled{background:rgba(255,255,255,.92);box-shadow:none}
 .hl-row img{background:var(--bg2)}
 .hl-name b,.hl-num b,.hl-foot b{font-family:var(--sans);font-weight:700;color:var(--txt)}
 .hl-name b,.hl-num b{font-size:14px;font-variant-numeric:normal}
-.st-sum b,.st-kpi b,.km-total b,.km-mixrow b{font-variant-numeric:normal}
+.st-sum b,.st-kpi b{font-variant-numeric:normal}
 .hl-name small,.hl-num small{color:var(--faint)}
 .hl-foot{border-top:1px solid var(--line2);margin-top:4px;padding:14px 10px 6px;color:var(--muted);justify-content:center;gap:8px 26px}
 /* sektioner */
@@ -1314,7 +1186,6 @@ footer{background:var(--plum)}
     <a href="#kreatorer">Kreatörer</a>
     <a href="#tjanster">Tjänster</a>
     <a href="#plattformen">Plattformen</a>
-    <a href="priser.html">Priser</a>
     <a href="market-entry.html">Market Entry</a>
     <a href="benchmark.html">Benchmark</a>
     <a href="kreator.html">För kreatörer</a>
@@ -1414,7 +1285,7 @@ footer{background:var(--plum)}
   </div>
 
   <div class="creators-cta reveal">
-    <a class="book" href="/priser.html">Få pris direkt →</a>
+    <a class="book" href="/start.html">Be om ett kampanjförslag →</a>
   </div>
 </section>
 
@@ -1538,10 +1409,10 @@ footer{background:var(--plum)}
         <p>När ni behöver innehåll ute snabbt och inte vill förhandla om varken omfattning eller pris. Sprint är samma process som våra kampanjer, men paketerad med fast tidplan och fast pris.</p>
         <div class="sub-grid">
           <div class="sub"><span class="label">Tidplanen</span><p>Brief hos oss på måndagen. Rosterförslag inom 48 timmar, manus godkända inom en vecka, publicerat inom 14 dagar. Datumen står i avtalet, inte i en ambition.</p></div>
-          <div class="sub"><span class="label">Fast pris</span><p>Ni väljer antal kreatörer och videor, och får priset direkt i vår kalkylator innan ni pratar med oss. Ingen offertrunda, ingen förhandling per kampanj.</p></div>
+          <div class="sub"><span class="label">Fast pris</span><p>Vi föreslår kreatörer och antal filmer utifrån er brief. Ni får en offert för hela uppdraget.</p></div>
           <div class="sub"><span class="label">När det passar</span><p>Lansering med satt datum, kampanjfönster som redan börjat, eller när ni vill testa creator marketing utan att binda upp ett kvartal.</p></div>
         </div>
-        <a class="book js-proposal" href="mailto:hello@luminatemedia.se?subject=Sprint">Räkna på en sprint →</a>
+        <a class="book" href="mailto:hello@luminatemedia.se?subject=Sprint">Fråga om en sprint →</a>
       </div>
     </div></div>
   </div>
@@ -1637,7 +1508,7 @@ footer{background:var(--plum)}
   <div class="faq-list">
     <div class="faq-item reveal">
       <h3>Vad kostar influencer marketing i Sverige?</h3>
-      <p>Priset sätts per kreatör och video. Hos oss kostar en video mellan 2 900 kr för ett mikrokonto och 9 300 kr för ett av de största kontona, och priset sjunker per video när ni bokar fler. En kampanj med fem kreatörer landar typiskt runt 32 000 kr organiskt. Ni kan räkna ut ert eget pris direkt i kalkylatorn på den här sidan utan att prata med en säljare först — eller läs <a href="priser.html">hela prislistan</a>.</p>
+      <p>Vi tar fram en offert utifrån ert mål, valet av kreatörer, antalet filmer och vilka rättigheter ni behöver. Ni får ett totalpris innan ni bestämmer er.</p>
     </div>
     <div class="faq-item reveal">
       <h3>Vad kostar det att samarbeta med en TikTok-kreatör?</h3>
@@ -1653,7 +1524,7 @@ footer{background:var(--plum)}
     </div>
     <div class="faq-item reveal">
       <h3>Vad är Spark Ads?</h3>
-      <p>Spark Ads innebär att ni annonserar med kreatörens organiska video från ert eget annonskonto, med hennes namn och engagemang kvar. Hos oss köps rättigheterna först efter publicering — ni har 14 dagar på er att välja vilka videor ni vill förstärka, med de organiska siffrorna framför er. Påslaget är 25 % av grundpriset för 30 dagar och upp till 90 % för ett år.</p>
+      <p>Med Spark Ads kan ni annonsera med kreatörens video från ert eget TikTok-konto. Vi kommer överens om användningstid och kostnad i offerten.</p>
     </div>
     <div class="faq-item reveal">
       <h3>Hur lång tid tar en kampanj?</h3>
@@ -1740,113 +1611,6 @@ footer{background:var(--plum)}
   </div>
 </div>
 
-<div class="bmodal" id="kmodal" role="dialog" aria-modal="true" aria-label="Skapa kampanjförslag">
-  <div class="bm-back" id="km-back"></div>
-  <div class="km-panel">
-    <div class="bm-head">
-      <svg viewBox="0 0 400 435" aria-hidden="true"><g transform="translate(0,435) scale(0.1,-0.1)"><path fill="currentColor" d="M62 2174 l3 -2119 1230 -2 c677 -2 1243 1 1259 5 29 8 29 8 -140 183 -93 96 -232 240 -309 320 l-140 147 -655 1 -655 0 -3 1499 -2 1500 -291 288 c-159 159 -292 291 -295 293 -2 2 -3 -949 -2 -2115z M3694 2953 c-136 -142 -386 -400 -554 -573 -168 -173 -387 -399 -485 -502 -98 -104 -182 -188 -185 -188 -4 0 -42 37 -86 83 -517 538 -911 945 -1141 1177 l-243 245 0 -459 0 -458 88 -92 c48 -51 247 -261 442 -467 315 -331 791 -834 891 -941 49 -53 20 -76 400 329 189 202 390 414 446 472 l102 106 1 -811 0 -812 23 -6 c12 -3 142 -6 290 -6 l267 0 0 1580 c0 869 -2 1580 -4 1580 -2 0 -115 -116 -252 -257z"/></g></svg>
-      <span class="bm-title">Kampanjbyggaren</span>
-      <span class="bm-spacer"></span>
-      <button class="bm-close" id="km-close" aria-label="Stäng">×</button>
-    </div>
-    <div class="km-body">
-
-      <div class="km-step" id="km-step1">
-        <p class="km-intro">Berätta vad ni behöver — vi räknar direkt på nätverkets faktiska snittpriser och snittvisningar.</p>
-
-        <div class="km-field">
-          <span class="f-label">Antal kreatörer — 26 = hela nätverket</span>
-          <div class="km-count-row">
-            <input type="range" id="km-count" min="1" max="26" value="5" aria-label="Antal kreatörer">
-            <span class="km-count-out" id="km-count-out">5</span>
-          </div>
-        </div>
-
-        <div class="km-field">
-          <span class="f-label">Videos per kreatör</span>
-          <div class="km-toggle" id="km-videos">
-            <button type="button" data-v="1" class="selected">1 video</button>
-            <button type="button" data-v="2">2 videos · större rabatt</button>
-          </div>
-        </div>
-
-        <div class="km-field">
-          <span class="f-label">Kampanjfokus</span>
-          <div class="km-toggle" id="km-focus">
-            <button type="button" data-f="bred" class="selected">Bred räckvidd</button>
-            <button type="button" data-f="topp">Toppnamn</button>
-            <button type="button" data-f="micro">Micro-styrka</button>
-          </div>
-        </div>
-
-        <div class="km-field">
-          <span class="f-label">Rättigheter</span>
-          <div class="km-toggle" id="km-rights">
-            <button type="button" data-r="org" class="selected">Bara organiskt</button>
-            <button type="button" data-r="spark">+ Spark Ads</button>
-          </div>
-          <div class="km-periods" id="km-periods" hidden>
-            <button type="button" data-p="0" class="selected">30 dagar</button>
-            <button type="button" data-p="1">90 dagar</button>
-            <button type="button" data-p="2">6 månader</button>
-            <button type="button" data-p="3">12 månader</button>
-          </div>
-          <p class="km-hint" id="km-rights-hint">Videon publiceras i kreatörens egna kanaler. Ni kan köpa Spark Ads i efterhand — ni har 14 dagar från publicering på er att bestämma, med de organiska siffrorna framför er.</p>
-        </div>
-
-        <div class="km-field km-two">
-          <div>
-            <label class="f-label" for="km-goal">Önskade visningar — valfritt</label>
-            <input class="km-budget-input" type="text" inputmode="numeric" id="km-goal" placeholder="t.ex. 500 000">
-          </div>
-          <div>
-            <label class="f-label" for="km-budget">Budget i kr — valfritt</label>
-            <input class="km-budget-input" type="text" inputmode="numeric" id="km-budget" placeholder="t.ex. 50 000">
-          </div>
-        </div>
-        <p class="km-hint">Fyll i det ni utgår från — ett räckviddsmål, en budget, eller inget alls och styr antalet kreatörer själva. Vi räknar fram resten.</p>
-
-        <button type="button" class="book km-generate" id="km-generate">Skapa förslag ✦</button>
-      </div>
-
-      <div class="km-step" id="km-loading" hidden>
-        <div class="km-genanim" id="km-genmsg">Analyserar nätverket …</div>
-      </div>
-
-      <div class="km-step" id="km-step2" hidden>
-        <span class="label" style="display:block;margin-bottom:14px;color:rgba(231,153,156,.9)">Ert kampanjförslag</span>
-        <p class="km-adapt" id="km-adapt" hidden></p>
-        <div id="km-mix"></div>
-        <div class="km-minigrid">
-          <div class="km-mini"><b id="km-views">–</b><span>Estimerade visningar — organiskt, utan annonsbudget</span></div>
-          <div class="km-mini"><b id="km-vidcount">–</b><span>Videos totalt</span></div>
-        </div>
-        <div class="km-pricebox">
-          <div class="km-priceline"><span>Kreatörer — organiskt</span><s id="km-list">–</s></div>
-          <div class="km-priceline km-spark" id="km-sparkline" hidden><span id="km-sparklabel">Spark Ads-rättigheter</span><span id="km-sparkval">–</span></div>
-          <div class="km-priceline km-disc"><span id="km-disclabel">Volymrabatt</span><span id="km-discount">–</span></div>
-          <div class="km-total"><span>Rabatterat pris<br>genom Luminate</span><b id="km-final">–</b></div>
-        </div>
-        <div class="km-save" id="km-save">Ni sparar –</div>
-        <ul class="km-why">
-          <li>I större upplägg ingår 3 mindre kreatörer på köpet — samma brief, 0 kr</li>
-          <li>Ett avtal, en kontaktperson — vi koordinerar alla kreatörer åt er</li>
-          <li>Vi förhandlar kreatörspriserna — ni betalar mindre än vid direktkontakt</li>
-          <li>Spark Ads-rättigheter köps först när ni sett vilken video som levererar</li>
-          <li>Manus- och videogodkännande i två steg — ni har alltid sista ordet</li>
-        </ul>
-        <p class="km-note">Estimat baserat på kreatörernas faktiska snittpriser och snittvisningar — senaste 20 videos per kreatör, verifierade direkt från TikTok. Rabatten växer med antalet videos — upp till 18 % när hela nätverket bokas. Spark Ads köps separat och omfattas därför inte av volymrabatten; ni bestämmer först efter publicering, med de organiska siffrorna framför er. Slutgiltigt förslag med namngivna kreatörer och exakta priser får ni inom två arbetsdagar efter ett möte.</p>
-        <div class="km-ctas">
-          <button type="button" class="book" id="km-book">Boka möte →</button>
-          <a class="book ghost" id="km-mail" href="mailto:hello@luminatemedia.se?subject=Kampanjf%C3%B6rslag">Mejla mig förslaget</a>
-        </div>
-        <button type="button" class="km-back-link" id="km-redo">← Ändra förslaget</button>
-      </div>
-
-    </div>
-  </div>
-</div>
-
 <script>
 const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
 
@@ -1919,214 +1683,6 @@ document.querySelectorAll('.js-book').forEach(a => {
 document.getElementById('bm-close').addEventListener('click', closeBooking);
 document.getElementById('bm-back').addEventListener('click', closeBooking);
 addEventListener('keydown', e => { if (e.key === 'Escape' && bmodal.classList.contains('show')) closeBooking(); });
-
-/* campaign builder — tiers speglar det verkliga nätverket (27 prissatta + 3 som ingår i större upplägg = 30) */
-const TIERS = [
-  {key:'storst', label:'Störst',        range:'190–300K följare', max:2,  price:9300, views:56000},
-  {key:'topp',   label:'Toppkreatör',   range:'90–150K följare',  max:4,  price:6800, views:41000},
-  {key:'stor',   label:'Stor kreatör',  range:'60–90K följare',   max:5,  price:6100, views:38000},
-  {key:'mellan', label:'Mellankreatör', range:'20–60K följare',   max:11, price:4500, views:35000},
-  {key:'micro',  label:'Microkreatör',  range:'5–20K följare',    max:4,  price:2900, views:33000}
-];
-const KM_MAX = TIERS.reduce((s,t)=>s+t.max,0);            /* 27 */
-const KM_FREE = {count:3, views:22000, min:14};            /* 3 minsta ingår utan kostnad först från min betalda videor = största paketet på prissidan (Love 25 nov 2026) */
-const MIX = { bred:[.15,.22,.25,.26,.12], topp:null, micro:null };
-const kmodal = document.getElementById('kmodal');
-/* Spark Ads-rättigheter: påslag på kreatörernas grundpris, samma trappa som i våra offerter. */
-const SPARK = [
-  {label:'30 dagar',   up:.25},
-  {label:'90 dagar',   up:.45},
-  {label:'6 månader',  up:.70},
-  {label:'12 månader', up:.90}
-];
-let kmVideos = 1, kmFocus = 'bred', kmRights = false, kmPeriod = 0, kmState = null;
-
-const fmtKr = n => Math.round(n).toLocaleString('sv-SE') + ' kr';
-const fmtViews = n => n >= 1e6 ? (Math.round(n/1e5)/10).toLocaleString('sv-SE') + ' M' : Math.round(n/1e3).toLocaleString('sv-SE') + 'K';
-
-function kmAlloc(n, focus){
-  n = Math.min(n, KM_MAX);
-  const counts = TIERS.map(()=>0), caps = TIERS.map(t=>t.max);
-  /* Störst och Topp är alltid med — ett stort namn bär kampanjen och
-     ger den räckvidd per video som mindre konton inte når. */
-  if (n >= 1) counts[0] = 1;
-  if (n >= 2) counts[1] = 1;
-  let left = n - counts.reduce((a,b)=>a+b,0);
-  const order = focus === 'micro' ? [4,3,2,1,0]
-              : focus === 'topp'  ? [0,1,2,3,4]
-              : [2,1,3,0,4];
-  if (focus === 'micro' || focus === 'topp') {
-    /* fyller klass för klass i vald riktning */
-    for (const i of order) { const take = Math.min(left, caps[i] - counts[i]); counts[i] += take; left -= take; }
-    return counts;
-  }
-  /* bred: viktad fördelning, cappad mot vad som faktiskt finns i varje tier */
-  MIX.bred.forEach((x,i)=>{ counts[i] += Math.min(Math.floor(x * left), caps[i] - counts[i]); });
-  left = n - counts.reduce((a,b)=>a+b,0);
-  /* resten varvtals, så mixen håller sig bred i stället för att stapla en klass */
-  let guard = 0;
-  while (left > 0 && guard++ < 200) {
-    let placed = false;
-    for (const i of order) {
-      if (left <= 0) break;
-      if (counts[i] < caps[i]) { counts[i]++; left--; placed = true; }
-    }
-    if (!placed) break;
-  }
-  return counts;
-}
-/* rabatten växer med antalet videos — max 18 % vid hela nätverket, 1 video var (26 videos) */
-function kmDiscount(videos){
-  return videos>=26?18 : videos>=20?15 : videos>=15?12 : videos>=10?9 : videos>=6?6 : videos>=3?3 : 0;
-}
-function kmCalc(n, v, focus, rights, period){
-  const counts = kmAlloc(n, focus);
-  n = counts.reduce((a,b)=>a+b,0);
-  const list = counts.reduce((s,c,i)=>s + c*TIERS[i].price, 0) * v;
-  const free = n * v >= KM_FREE.min ? KM_FREE.count : 0;
-  const views = (counts.reduce((s,c,i)=>s + c*TIERS[i].views, 0) + (free ? KM_FREE.views : 0)) * v;
-  const disc = kmDiscount(n * v);
-  /* Spark Ads köps separat och omfattas därför inte av volymrabatten. */
-  const spark = rights ? list * SPARK[period].up : 0;
-  const saved = list * disc / 100;
-  return {n, v, focus, counts, list, disc, saved, spark, period, free,
-          final: list * (1 - disc/100) + spark, views};
-}
-function kmRender(st){
-  kmState = st;
-  document.getElementById('km-mix').innerHTML = st.counts.map((c,i)=> c ?
-    `<div class="km-mixrow"><b>${c}×</b><span>${TIERS[i].label}</span><small>${TIERS[i].range} · ${TIERS[i].max} i nätverket</small></div>` : '').join('') +
-    (st.free ? `<div class="km-mixrow"><b>${st.free}×</b><span>Mindre kreatörer — på köpet</span><small>0 kr</small></div>` : '');
-  document.getElementById('km-views').textContent = '≈ ' + fmtViews(st.views);
-  document.getElementById('km-vidcount').textContent = (st.n + st.free) * st.v + ' videos' + (st.free ? ' · ' + st.free * st.v + ' på köpet' : '');
-  document.getElementById('km-list').textContent = fmtKr(st.list);
-  const sl = document.getElementById('km-sparkline');
-  sl.hidden = !st.spark;
-  if (st.spark) {
-    document.getElementById('km-sparklabel').textContent = 'Spark Ads-rättigheter · ' + SPARK[st.period].label + ' (+' + Math.round(SPARK[st.period].up * 100) + ' %)';
-    document.getElementById('km-sparkval').textContent = '+' + fmtKr(st.spark);
-  }
-  document.getElementById('km-disclabel').textContent = 'Volymrabatt −' + st.disc + ' %';
-  document.getElementById('km-discount').textContent = '−' + fmtKr(st.saved);
-  document.getElementById('km-final').textContent = fmtKr(st.final);
-  document.getElementById('km-save').textContent = 'Ni sparar ' + fmtKr(st.saved) + ' genom Luminate';
-  const mailBody =
-    'Hej Luminate!\n\nVi har byggt ett kampanjförslag på er hemsida och vill veta mer:\n\n' +
-    st.counts.map((c,i)=>c?`${c} × ${TIERS[i].label} (${TIERS[i].range})`:'').filter(Boolean).join('\n') +
-    (st.free ? `\n${st.free} × mindre kreatörer på köpet` : '') + `\n${(st.n+st.free)*st.v} videos totalt` +
-    `\nRättigheter: ${st.spark ? 'Spark Ads ' + SPARK[st.period].label : 'Bara organiskt'}` +
-    `\nEstimerad räckvidd: ${fmtViews(st.views)} visningar` +
-    `\nEstimat: ${fmtKr(st.final)} (efter ${st.disc} % volymrabatt)\n\nFöretag:\nKontaktperson:\nTelefon:`;
-  document.getElementById('km-mail').href = 'mailto:hello@luminatemedia.se?subject=' +
-    encodeURIComponent('Kampanjförslag från hemsidan') + '&body=' + encodeURIComponent(mailBody);
-}
-function kmShow(step){
-  ['km-step1','km-loading','km-step2'].forEach(id => document.getElementById(id).hidden = id !== step);
-  document.querySelector('#kmodal .km-body').scrollTop = 0;
-}
-function openProposal(){
-  lastFocus = document.activeElement;
-  kmodal.classList.add('show');
-  document.body.classList.add('bm-open');
-  kmShow('km-step1');
-  document.getElementById('km-close').focus();
-}
-function closeProposal(){
-  kmodal.classList.remove('show');
-  document.body.classList.remove('bm-open');
-  if (lastFocus) lastFocus.focus();
-}
-document.querySelectorAll('.js-proposal').forEach(a => {
-  a.addEventListener('click', e => { e.preventDefault(); openProposal(); });
-});
-document.getElementById('km-close').addEventListener('click', closeProposal);
-document.getElementById('km-back').addEventListener('click', closeProposal);
-addEventListener('keydown', e => { if (e.key === 'Escape' && kmodal.classList.contains('show')) closeProposal(); });
-
-document.getElementById('km-count').addEventListener('input', e => {
-  document.getElementById('km-count-out').textContent = e.target.value;
-});
-document.querySelectorAll('#km-videos button').forEach(b => b.addEventListener('click', () => {
-  document.querySelectorAll('#km-videos button').forEach(x => x.classList.remove('selected'));
-  b.classList.add('selected'); kmVideos = +b.dataset.v;
-}));
-document.querySelectorAll('#km-focus button').forEach(b => b.addEventListener('click', () => {
-  document.querySelectorAll('#km-focus button').forEach(x => x.classList.remove('selected'));
-  b.classList.add('selected'); kmFocus = b.dataset.f;
-}));
-document.querySelectorAll('#km-rights button').forEach(b => b.addEventListener('click', () => {
-  document.querySelectorAll('#km-rights button').forEach(x => x.classList.remove('selected'));
-  b.classList.add('selected');
-  kmRights = b.dataset.r === 'spark';
-  document.getElementById('km-periods').hidden = !kmRights;
-  document.getElementById('km-rights-hint').textContent = kmRights
-    ? 'Videon får användas som annons från ert eget annonskonto under vald period. Ni äger annonskontot och mediebudgeten — vi sätter upp och optimerar för 15 % av mediespenden.'
-    : 'Videon publiceras i kreatörens egna kanaler. Ni kan köpa Spark Ads i efterhand — ni har 14 dagar från publicering på er att bestämma, med de organiska siffrorna framför er.';
-}));
-document.querySelectorAll('#km-periods button').forEach(b => b.addEventListener('click', () => {
-  document.querySelectorAll('#km-periods button').forEach(x => x.classList.remove('selected'));
-  b.classList.add('selected'); kmPeriod = +b.dataset.p;
-}));
-
-document.getElementById('km-generate').addEventListener('click', () => {
-  let n = +document.getElementById('km-count').value;
-  const budget = parseInt((document.getElementById('km-budget').value || '').replace(/\D/g,''), 10);
-  const goal = parseInt((document.getElementById('km-goal').value || '').replace(/\D/g,''), 10);
-  const adapt = document.getElementById('km-adapt');
-  adapt.hidden = true;
-  const notes = [];
-
-  /* räckviddsmålet styr i första hand: minsta uppsättning som når dit */
-  let needed = null;
-  if (goal && goal >= 1000) {
-    needed = null;
-    for (let i = 1; i <= 26; i++) {
-      if (kmCalc(i, kmVideos, kmFocus, kmRights, kmPeriod).views >= goal) { needed = i; break; }
-    }
-    if (needed === null) {
-      n = 26;
-      notes.push('Hela nätverket ger ' + fmtViews(kmCalc(26, kmVideos, kmFocus, kmRights, kmPeriod).views) +
-                 ' estimerade visningar — för ' + fmtViews(goal) + ' behövs två videor per kreatör eller Spark Ads ovanpå.');
-    } else {
-      n = needed;
-      notes.push('För ' + fmtViews(goal) + ' visningar räcker ' + n + ' kreatör' + (n > 1 ? 'er' : '') + '.');
-    }
-  }
-
-  /* budgeten sätter taket */
-  if (budget && budget >= 2000) {
-    let fits = 0;
-    for (let i = 1; i <= 26; i++) { if (kmCalc(i, kmVideos, kmFocus, kmRights, kmPeriod).final <= budget) fits = i; }
-    if (!fits) {
-      notes.push('Budgeten räcker inte till en hel kreatör i det här upplägget — hör av er så löser vi något.');
-    } else if (needed !== null && fits < needed) {
-      n = fits;
-      notes.push('Budgeten på ' + fmtKr(budget) + ' räcker till ' + fits + ' av dem — förslaget nedan är vad som ryms.');
-    } else if (needed === null) {
-      n = fits;
-      notes.push('Anpassat till er budget på ' + fmtKr(budget) + ' — ' + fits + ' kreatörer ryms.');
-    }
-  }
-
-  if (notes.length) {
-    n = Math.max(1, Math.min(26, n));
-    document.getElementById('km-count').value = n;
-    document.getElementById('km-count-out').textContent = n;
-    adapt.textContent = '✦ ' + notes.join(' ');
-    adapt.hidden = false;
-  }
-  kmRender(kmCalc(n, kmVideos, kmFocus, kmRights, kmPeriod));
-  if (reduced) { kmShow('km-step2'); return; }
-  kmShow('km-loading');
-  const msgs = ['Analyserar nätverket …','Matchar kreatörer mot ert fokus …','Räknar på snittvisningar …','Förhandlar fram er rabatt …'];
-  let mi = 0;
-  const msgEl = document.getElementById('km-genmsg');
-  msgEl.textContent = msgs[0];
-  const iv = setInterval(() => { mi++; if (msgs[mi]) msgEl.textContent = msgs[mi]; }, 550);
-  setTimeout(() => { clearInterval(iv); kmShow('km-step2'); }, 2100);
-});
-document.getElementById('km-redo').addEventListener('click', () => kmShow('km-step1'));
-document.getElementById('km-book').addEventListener('click', () => { closeProposal(); openBooking(); });
 
 /* hero: live-panel och stegens mini-ui bygger på kreatörskorten och samma data som resten av sidan */
 const HL = (() => {

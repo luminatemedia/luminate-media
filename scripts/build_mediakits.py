@@ -7,7 +7,6 @@ så att förfrågningar om samarbeten hamnar hos oss.
 
 Siffrorna läses ur data/stats.json (följare, likes) och data/views.json
 (snitt och median över de senaste 20 videorna) — samma källor som startsidan.
-Prisklassen följer TIERS i index.html, samma som priser.html. Körs nattligen.
 """
 import html as H
 import json
@@ -17,16 +16,16 @@ from datetime import datetime
 from urllib.parse import quote
 
 root = pathlib.Path(__file__).resolve().parents[1]
-idx = (root / "index.html").read_text(encoding="utf-8")
-prices = (root / "priser.html").read_text(encoding="utf-8")
+layout = (root / "affiliate.html").read_text(encoding="utf-8")
 creators = json.loads((root / "data/creators.json").read_text(encoding="utf-8"))
 stats = json.loads((root / "data/stats.json").read_text(encoding="utf-8"))
 views = json.loads((root / "data/views.json").read_text(encoding="utf-8"))
 
-TIERS = [{"label": l, "range": r, "price": int(p)}
-         for l, r, p in re.findall(r"\{key:'\w+',\s*label:'([^']+)',\s*range:'([^']+)',\s*max:\d+,\s*price:(\d+),", idx)]
-FONTS = re.search(r"<style>\s*(@font-face.*?)</style>", prices, re.S).group(1)
-LOGO = re.search(r'<a class="brand" href="/">(<svg.*?</svg>)', prices, re.S).group(1)
+FONTS = """@font-face{font-family:'Archivo Black';font-style:normal;font-weight:400;font-display:swap;src:url(/assets/fonts/archivo-black.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:'Instrument Serif';font-style:italic;font-weight:400;font-display:swap;src:url(/assets/fonts/instrument-serif-italic.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:'Schibsted Grotesk';font-style:normal;font-weight:400 700;font-display:swap;src:url(/assets/fonts/schibsted-grotesk.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+"""
+LOGO = re.search(r'(<svg viewBox="0 0 400 435".*?</svg>)', layout, re.S).group(1)
 BOOK = "https://calendar.app.google/8vFghCDtFN2itfJU8"
 
 sv = lambda n: f"{int(round(n)):,}".replace(",", " ")
@@ -41,14 +40,6 @@ def short(n):
         return f"{round(n/1000)}K"
     return sv(n)
 
-
-def tier(followers):
-    # Klassgränser enligt prislistan: 190K+, 90K+, 60K+, 20K+, annars micro.
-    bounds = [190_000, 90_000, 60_000, 20_000, 0]
-    for t, b in zip(TIERS, bounds):
-        if followers >= b:
-            return t
-    return TIERS[-1]
 
 
 try:
@@ -65,7 +56,6 @@ for handle, c in creators.items():
     s = stats.get("creators", {}).get(handle, {})
     v = views.get("creators", {}).get(handle, {})
     followers = s.get("followers")
-    t = tier(followers or 0)
     name = H.escape(c["name"])
     email = H.escape(c["email"])
     has_video = (root / "assets/creators/video" / f"{handle}.mp4").exists()
@@ -126,8 +116,6 @@ h1{{font-family:var(--black);font-weight:400;font-size:clamp(30px,5.6vw,56px);li
 .tile{{border:1px solid rgba(231,153,156,.25);border-radius:16px;padding:16px 18px}}
 .tile b{{display:block;font-family:var(--black);font-weight:400;font-size:clamp(22px,3vw,30px);line-height:1.1}}
 .tile span{{display:block;font-size:12.5px;color:rgba(255,255,255,.6);margin-top:4px}}
-.price{{border-left:3px solid var(--pink);padding:4px 0 4px 16px;margin:18px 0 26px;font-weight:500;color:rgba(255,255,255,.85)}}
-.price strong{{color:var(--pink);white-space:nowrap}}
 .contact{{background:rgba(231,153,156,.1);border:1px solid rgba(231,153,156,.3);border-radius:20px;padding:22px}}
 .contact h2{{font-family:var(--black);font-weight:400;font-size:18px;text-transform:uppercase;margin-bottom:6px}}
 .contact p{{font-size:14.5px;color:rgba(255,255,255,.75);margin-bottom:16px}}
@@ -163,9 +151,6 @@ h1{{font-family:var(--sans);font-weight:700;text-transform:none;letter-spacing:-
 .tile{{background:#fff;border:1px solid rgba(0,0,0,.07);border-radius:16px;box-shadow:var(--shadow)}}
 .tile b{{font-family:var(--sans);font-weight:700;letter-spacing:-.02em;font-variant-numeric:normal;color:var(--txt)}}
 .tile span{{color:var(--faint);font-size:12px;font-weight:600;letter-spacing:.04em;text-transform:uppercase}}
-.price{{border-left:2px solid var(--pink-2);color:var(--muted);font-weight:400}}
-.price strong{{color:var(--txt);font-weight:700}}
-.price a{{color:var(--txt);font-weight:600;text-decoration:underline;text-underline-offset:3px}}
 .contact{{background:var(--bg2);border:0;border-radius:18px}}
 .contact h2{{font-family:var(--sans);font-weight:700;text-transform:none;font-size:18px;letter-spacing:-.01em;color:var(--txt)}}
 .contact p{{color:var(--muted);font-weight:400}}
@@ -203,7 +188,6 @@ th,td{{border-bottom-color:var(--line)}}
       <div class="tiles">
 {tiles_html}
       </div>
-      <div class="price">Storleksklass: <strong>{H.escape(t["label"])}</strong> · från <strong>{sv(t["price"])} kr</strong> per video, före volymrabatt. <a href="/priser.html">Hela prislistan →</a></div>
       <div class="contact">
         <h2>Samarbeten</h2>
         <p>Alla förfrågningar om samarbeten med {name} går via Luminate Media. Vi återkommer med upplägg och pris.</p>
