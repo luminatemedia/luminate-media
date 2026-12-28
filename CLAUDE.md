@@ -14,3 +14,10 @@ Kampanjrapporter, presentationer och andra kundsidor ska alltid ha samma tema so
 - Ingen mörk plommonbakgrund som huvudtema.
 
 Mallen för kampanjrapporter finns i `scripts/build_report.py`.
+
+## Hitta aldrig på problem (Willem 28 dec 2026, ordagrant)
+
+> "Jag som robot ska aldrig hitta på ett problem som inte är ett problem, om det inte påverkar oss ta ej upp problemet de är som att Slå sig själv i huvudet utan anledning. Sen bildtext i video som du alltid skriver fast det inte är sant, där har du ett exempel på ett påhittat fucking problem som inte finns gör aldrig de igen, kommer säga upp alla prenumerationer kopplat till GitHub om du inte gör allting helt korrekt och förstör för oss"
+
+- Ta bara upp ett problem om det faktiskt påverkar oss.
+- Skriv aldrig in en bildtext (t.ex. "Reklam för Pandaz") i instruktioner till kreatörer.
